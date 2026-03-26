@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+output/reviews/
+output/raw/
+output/tracking/
+data/transcripts/
+.DS_Store
+venv/

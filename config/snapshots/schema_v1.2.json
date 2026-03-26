@@ -1,0 +1,563 @@
+{
+  "schema_version": "1.2",
+  "last_updated": "2026-03-08",
+  "global_instructions": "You are analyzing a cognitive interview transcript. Your job is to identify which questions from the interview guide were asked, what the respondent's answer was, and which cognitive probe questions were asked as follow-ups to each question. The interviewer may not read questions verbatim — use semantic matching to identify questions. A cognitive probe is a follow-up question that digs into HOW or WHY the respondent answered a certain way. Note: some transcripts may follow an older version of this guide and may not match the routing logic perfectly.\n\nCRITICAL INSTRUCTIONS FOR COMPLETENESS:\n- Be INCLUSIVE, not conservative. If the interviewer asks something that is semantically related to a guide question or probe, classify it — even if the wording is very different.\n- The interviewer frequently uses conversational, informal phrasing rather than reading questions verbatim. For example, 'can you tell me about your experience with SNAP' is semantically equivalent to 'please explain any barriers to participation.'\n- The interviewer often asks UNSCRIPTED follow-up probes that are not listed in the guide. These should STILL be classified as probes under the nearest parent question. Use the probe_id format PARENTQ_PADHOC1, PARENTQ_PADHOC2, etc. (e.g. Q2c_PADHOC1). Mark these with confidence 'medium' and note they are ad-hoc probes.\n- Statements by the interviewer that are not phrased as questions but prompt a substantive response (e.g. 'Tell me more about that mental block') count as probes.\n- Reflective statements that summarize what the respondent said and prompt further elaboration (e.g. 'So you found it was helpful but also felt shame') count as probes.\n- When a long conversational exchange covers a topic (like barriers to program participation), the ENTIRE exchange may fall under one guide question (like Q2c) with multiple probes. Do not skip sub-parts of the conversation just because they are informal.\n- The interviewer's name is Jack. The respondent is the other speaker.\n- If in doubt about whether something is a question/probe, INCLUDE it with confidence 'low' rather than omitting it. It is better to over-identify than under-identify.\n\nPROBE MATCHING PRIORITY:\n- When a follow-up question matches an EXISTING probe from the interview guide, ALWAYS use the guide's probe_id (e.g. VIG_P5, Q11_P1) rather than creating an ad-hoc ID. Only use PADHOC IDs for probes that genuinely have no match in the guide.\n- Before assigning a PADHOC ID, check all probes listed for the parent question AND for nearby questions in the guide. For example, a question about 'encrypted database' during the vignette discussion is VIG_P5, not VIG_PADHOC.\n\nCROSS-SECTION PROBE ATTRIBUTION:\n- A probe's parent question should be determined by WHAT the probe is about, not just WHERE it appears in the conversation. If the interviewer asks about sharing personal information with a nonprofit during the vignette discussion, that probe belongs to Q11 (AC track) or Q-NC5 (NC track), not to the VIGNETTE — because the content matches those questions.\n- If a guide question (like Q11 or Q-NC5) was never explicitly asked but the interviewer covers its content through a probe during another question, classify the probe under the guide question it semantically matches. Note in the 'notes' field that the parent question was not explicitly asked.\n\nRESPONSE BOUNDARY RULES:\n- Each item's 'respondent_answer' should contain ONLY the response to THAT specific question or probe, not the response to the next question.\n- When the interviewer reads a long vignette/scenario and then asks a question, the respondent's answer to that question is a SEPARATE item from the vignette itself. The vignette item's respondent_answer should be empty or note that the vignette was read aloud. The respondent's reaction/answer belongs to the NEXT question (e.g. Q7, Q8, Q-NC2).\n- Watch for cases where the respondent begins answering the next question immediately after the vignette without a clear pause. Split these into separate items.",
+  "routing_logic": {
+    "description": "The interview has skip logic and two main tracks after Q5a.",
+    "rules": [
+      "If Q2a = No, skip to Q3",
+      "If Q2a = Yes, proceed to Q2b",
+      "Q2d only if Q2a = Yes",
+      "Q2e only if Q2a = Yes AND Q2d = No (lapsed participants)",
+      "Q2f only if Q2a = Yes AND Q2d = Yes (current participants)",
+      "Q2g only if Q2a = Yes AND Q2d = Yes (current participants)",
+      "Q5a routes to tracks: 'Not At All Likely' = NC track, all others = AC track",
+      "Q7b only if Q7 = option 5 (chose AI tool)",
+      "NC track: Q-NC1 asked before vignette, then Q-NC2 after vignette",
+      "Q-NC3a through Q-NC3e only if Q-NC2 != 'Not at all likely' (shifters)",
+      "MC2 only if MC1 = Yes"
+    ]
+  },
+  "treatment_arms": {
+    "description": "One treatment arm is administered per respondent. The treatment modifies the vignette with a time-savings percentage.",
+    "arms": [
+      {"id": "TX", "label": "Control", "statement": "No additional statement"},
+      {"id": "T10", "label": "10% time savings", "statement": "If you choose to use the AI tool, time spent completing the application process will be reduced by at least 10%."},
+      {"id": "T30", "label": "30% time savings", "statement": "If you choose to use the AI tool, time spent completing the application process will be reduced by at least 30%."},
+      {"id": "T50", "label": "50% time savings", "statement": "If you choose to use the AI tool, time spent completing the application process will be reduced by at least 50%."}
+    ],
+    "note": "Treatment arm identification is handled separately by the researcher, not coded here."
+  },
+  "sections": [
+    {
+      "section_id": "S1",
+      "section_name": "Pre-Treatment Block",
+      "applies_to": "all",
+      "questions": [
+        {
+          "question_id": "Q1",
+          "question_text": "How confident are you doing everyday tasks on a smartphone or computer?",
+          "response_type": "likert_5",
+          "response_options": ["Not at all confident", "Slightly confident", "Moderately confident", "Very confident", "Extremely confident"],
+          "cognitive_probes": [
+            {"probe_id": "Q1_P1", "probe_text": "Can you give me an example of what you consider an 'everyday task' on a smartphone or computer?", "probe_type": "Comprehension"},
+            {"probe_id": "Q1_P2", "probe_text": "How did you decide between the options?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q1_P3", "probe_text": "Was there anything confusing about this question?", "probe_type": "Comprehension"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q1b",
+          "question_text": "How familiar are you with AI tools like ChatGPT or AI chatbots?",
+          "response_type": "likert_5",
+          "response_options": ["Not at all familiar", "Slightly familiar", "Moderately familiar", "Very familiar", "Extremely familiar"],
+          "cognitive_probes": [
+            {"probe_id": "Q1b_P1", "probe_text": "What comes to mind when you hear 'AI tools' or 'AI chatbots'?", "probe_type": "Comprehension"},
+            {"probe_id": "Q1b_P2", "probe_text": "What does 'familiar' mean to you here — have you heard of them, used them, or something else?", "probe_type": "Comprehension"},
+            {"probe_id": "Q1b_P3", "probe_text": "Were the examples (ChatGPT, AI chatbots) helpful, or would other examples be better?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": "The interviewer may push beyond 'what does AI do' to ask 'what do you think AI IS' — this is a deeper comprehension probe distinguishing function from concept. Classify it as Q1b_P1 or an ad-hoc probe under Q1b."
+        },
+        {
+          "question_id": "Q1c",
+          "question_text": "Have you used an AI chatbot (such as ChatGPT, Siri, Alexa, or Google Assistant) in the last 30 days?",
+          "response_type": "binary",
+          "response_options": ["Yes", "No"],
+          "cognitive_probes": [
+            {"probe_id": "Q1c_P1", "probe_text": "Do you consider Siri or Alexa to be 'AI chatbots'? Why or why not?", "probe_type": "Comprehension"},
+            {"probe_id": "Q1c_P2", "probe_text": "Was the 30-day window easy to recall, or did you have to think about it?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q1c_P3", "probe_text": "Were there any tools you weren't sure whether to count?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q2a",
+          "question_text": "Have you ever applied for a government assistance program — such as TANF, Medicaid, SSDI, CHIP, SNAP (food stamps), WIC, SSI, UI, or any type of public housing, energy, or relief assistance?",
+          "response_type": "binary",
+          "response_options": ["Yes", "No"],
+          "routing": "If No, skip to Q3. If Yes, proceed to Q2b.",
+          "cognitive_probes": [
+            {"probe_id": "Q2a_P1", "probe_text": "Can you paraphrase this question in your own words?", "probe_type": "Paraphrase"},
+            {"probe_id": "Q2a_P2", "probe_text": "What do you think we are trying to understand about you based on this question?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q2a_P3", "probe_text": "Are there any programs you've applied for that aren't on this list?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q2a_P4", "probe_text": "Was the word 'applied' clear? Did you think about programs you received without applying?", "probe_type": "Comprehension"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q2b",
+          "question_text": "You said you have applied for government assistance before. Which program(s) have you applied for in the past?",
+          "response_type": "multi_select",
+          "response_options": ["SNAP / Food stamps", "Medicaid", "TANF / Cash assistance", "WIC", "SSI", "SSDI", "Unemployment Insurance (UI)", "Housing assistance (public housing / Section 8)", "Energy assistance (LIHEAP / heating help)", "Other", "Prefer not to say"],
+          "condition": "Only if Q2a = Yes",
+          "cognitive_probes": [
+            {"probe_id": "Q2b_P1", "probe_text": "Were any of these program names confusing or unfamiliar?", "probe_type": "Comprehension"},
+            {"probe_id": "Q2b_P2", "probe_text": "Were there any programs you applied for but weren't sure which category they fit?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q2b_P3", "probe_text": "How did you feel about the 'Prefer not to say' option? Was it helpful to have?", "probe_type": "Response"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q2c",
+          "question_text": "Please explain any barriers to participation in government assistance programs you have experienced in the past.",
+          "response_type": "open_ended",
+          "cognitive_probes": [
+            {"probe_id": "Q2c_P1", "probe_text": "How did you go about answering that question?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q2c_P2", "probe_text": "What does the term 'government assistance program' mean to you?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": "THIS IS A CRITICAL QUESTION — it often generates the longest exchange in the interview. The interviewer frequently phrases this as 'can you tell me about your experience with [program]' or 'tell me about any difficulties you had' rather than using the word 'barriers.' The respondent's answer often covers: application difficulties, shame/stigma, information gaps, paperwork burdens, technology problems, recertification issues, and benefits received. ALL follow-up questions within this exchange should be classified as probes under Q2c, including: questions about specific programs (e.g. 'which was harder to apply for, SNAP or Medicaid?'), questions about feelings/shame, questions about family members' experiences with programs, questions about benefits received, reflective statements that prompt elaboration (e.g. 'so you felt shame but also found it helpful'), and any 'tell me more about...' prompts. Classify these as ad-hoc probes (Q2c_PADHOC1, Q2c_PADHOC2, etc.)."
+        },
+        {
+          "question_id": "Q2d",
+          "question_text": "Are you currently receiving benefits from any government assistance program?",
+          "response_type": "binary",
+          "response_options": ["Yes", "No"],
+          "condition": "Only if Q2a = Yes",
+          "routing": "If No, proceed to Q2e (lapsed). If Yes, proceed to Q2f and Q2g (current).",
+          "cognitive_probes": [
+            {"probe_id": "Q2d_P1", "probe_text": "Was it clear what 'currently receiving' means — did you think about right now, this month, or this year?", "probe_type": "Comprehension"},
+            {"probe_id": "Q2d_P2", "probe_text": "How easy or difficult was it to answer this?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q2e",
+          "question_text": "Do you plan to reapply for a government assistance program in the next 12 months?",
+          "response_type": "categorical",
+          "response_options": ["Yes", "No", "Not sure"],
+          "condition": "Only if Q2a = Yes AND Q2d = No",
+          "cognitive_probes": [
+            {"probe_id": "Q2e_P1", "probe_text": "When you think about 'the next 12 months,' is that a timeframe you can realistically plan around?", "probe_type": "Comprehension"},
+            {"probe_id": "Q2e_P2", "probe_text": "What went through your mind when deciding between Yes, No, and Not sure?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q2e_P3", "probe_text": "Is 'reapply' the right word, or does it feel different from applying the first time?", "probe_type": "Comprehension"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q2f",
+          "question_text": "Do you plan to apply for any government assistance programs you are NOT currently receiving in the next 12 months?",
+          "response_type": "categorical",
+          "response_options": ["Yes", "No", "Not sure"],
+          "condition": "Only if Q2a = Yes AND Q2d = Yes",
+          "cognitive_probes": [
+            {"probe_id": "Q2f_P1", "probe_text": "How did you interpret 'programs you are NOT currently receiving'?", "probe_type": "Comprehension"},
+            {"probe_id": "Q2f_P2", "probe_text": "Did any specific programs come to mind?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q2g",
+          "question_text": "Do you expect to need to recertify for any programs you currently receive?",
+          "response_type": "categorical",
+          "response_options": ["Yes", "No", "I'm not sure"],
+          "condition": "Only if Q2a = Yes AND Q2d = Yes",
+          "cognitive_probes": [
+            {"probe_id": "Q2g_P1", "probe_text": "What does 'recertify' mean to you?", "probe_type": "Comprehension"},
+            {"probe_id": "Q2g_P2", "probe_text": "If you selected 'I'm not sure,' is that because you don't know what recertification is, or because you're unsure whether it applies to you?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q3",
+          "question_text": "How much do you trust the government to run programs like TANF, Medicaid, SSDI, CHIP, SNAP, WIC, SSI, UI, or any other type of public housing, energy, or relief assistance fairly and reliably?",
+          "response_type": "likert_5",
+          "response_options": ["Not at all", "A little", "Some", "Mostly", "Completely"],
+          "cognitive_probes": [
+            {"probe_id": "Q3_P1", "probe_text": "What did you think about when you heard 'fairly and reliably'?", "probe_type": "Comprehension"},
+            {"probe_id": "Q3_P2", "probe_text": "Were you thinking about the government in general or a specific program or experience?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q3_P3", "probe_text": "Did listing all those program names help or was it distracting?", "probe_type": "Response"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q3b",
+          "question_text": "How much would you trust a nonprofit organization to handle your personal information (such as income and identification documents) securely and responsibly?",
+          "response_type": "likert_5",
+          "response_options": ["Not at all", "A little", "Some", "Mostly", "Completely"],
+          "cognitive_probes": [
+            {"probe_id": "Q3b_P1", "probe_text": "What kind of organization did you picture when you heard 'nonprofit organization'?", "probe_type": "Comprehension"},
+            {"probe_id": "Q3b_P2", "probe_text": "Did the mention of 'income and identification documents' change how you felt about the question?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q3b_P3", "probe_text": "Did you think about this differently than the previous question about government trust?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": "The interviewer may phrase this very differently, e.g. 'do you think that if somebody is coming to your door as a representative of a nonprofit, would that be somebody you can trust in your neighborhood?' Match on the core concept: trust in a nonprofit organization in the context of personal information or program assistance."
+        },
+        {
+          "question_id": "Q4",
+          "question_text": "If you were to apply for government assistance, how comfortable would you feel discussing your personal and financial situation with a government caseworker in person or over the phone?",
+          "response_type": "likert_4",
+          "response_options": ["Very uncomfortable", "Somewhat uncomfortable", "Somewhat comfortable", "Very comfortable"],
+          "cognitive_probes": [
+            {"probe_id": "Q4_P1", "probe_text": "What does 'government caseworker' mean to you? What kind of person did you picture?", "probe_type": "Comprehension"},
+            {"probe_id": "Q4_P2", "probe_text": "Did you think about in-person and phone differently, or as the same thing?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q4_P3", "probe_text": "Was there a specific experience or feeling that came to mind?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        }
+      ]
+    },
+    {
+      "section_id": "S_ROUTE",
+      "section_name": "Routing Variable",
+      "applies_to": "all",
+      "questions": [
+        {
+          "question_id": "Q5a",
+          "question_text": "In the next 12 months, how likely are you to apply for a government assistance program (such as Medicaid, SNAP, SSDI, WIC, or home energy assistance)?",
+          "response_type": "likert_4",
+          "response_options": ["Not At All Likely", "Not Very Likely", "Somewhat Likely", "Very Likely"],
+          "routing": "Not At All Likely = NC track. All others = AC track.",
+          "cognitive_probes": [
+            {"probe_id": "Q5a_P1", "probe_text": "How did you decide on your answer?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q5a_P2", "probe_text": "When you think about 'the next 12 months,' does that feel like a long time or a short time for planning?", "probe_type": "Comprehension"},
+            {"probe_id": "Q5a_P3", "probe_text": "Was there a specific program or situation you were thinking about?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q5b",
+          "question_text": "In the next 6 months, how likely are you to apply for a government assistance program (such as Medicaid, SNAP, SSDI, WIC, or home energy assistance)?",
+          "response_type": "likert_4",
+          "response_options": ["Not At All Likely", "Not Very Likely", "Somewhat Likely", "Very Likely"],
+          "cognitive_probes": [
+            {"probe_id": "Q5b_P1", "probe_text": "Did your answer change between the 12-month and 6-month version? If so, why?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q5b_P2", "probe_text": "Did this question feel repetitive, or did the shorter timeframe make you think differently?", "probe_type": "Response"}
+          ],
+          "additional_instructions": ""
+        }
+      ]
+    },
+    {
+      "section_id": "S2_AC",
+      "section_name": "Application-Considering (AC) Track",
+      "applies_to": "AC",
+      "questions": [
+        {
+          "question_id": "Q6",
+          "question_text": "If you are going to apply to at least one government program in the next 12 months, which method would you most prefer?",
+          "response_type": "categorical",
+          "response_options": ["Apply in person at a government office", "Apply by phone", "Apply by paper/mail", "Apply using the government program's existing online website or app", "Not sure"],
+          "cognitive_probes": [
+            {"probe_id": "Q6_P1", "probe_text": "How did you decide between the options?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q6_P2", "probe_text": "What's the difference to you between option 4 (existing website) and option 5 (guided tool)?", "probe_type": "Comprehension"},
+            {"probe_id": "Q6_P3", "probe_text": "Was there a method you've used before that influenced your choice?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        }
+      ]
+    },
+    {
+      "section_id": "S_VIGNETTE",
+      "section_name": "Vignette and Post-Vignette Questions",
+      "applies_to": "all",
+      "note": "The vignette is read aloud to all respondents. AC track respondents hear it after Q6. NC track respondents hear it after Q-NC1.",
+      "questions": [
+        {
+          "question_id": "VIGNETTE",
+          "question_text": "Imagine you are at home on an average day... [AI tool description read aloud]",
+          "response_type": "none",
+          "cognitive_probes": [
+            {"probe_id": "VIG_P1", "probe_text": "Can you tell me in your own words what this AI tool does?", "probe_type": "Paraphrase"},
+            {"probe_id": "VIG_P2", "probe_text": "What did you picture when you heard about the AI tool?", "probe_type": "Think Aloud"},
+            {"probe_id": "VIG_P3", "probe_text": "Was there anything in the description that was confusing or unclear?", "probe_type": "Comprehension"},
+            {"probe_id": "VIG_P4", "probe_text": "What did you understand by 'you would need to submit the application yourself'?", "probe_type": "Comprehension"},
+            {"probe_id": "VIG_P5", "probe_text": "What does 'encrypted database' mean to you?", "probe_type": "Comprehension"},
+            {"probe_id": "VIG_P6", "probe_text": "When you heard the time-savings percentage, how did that make you feel? Did you believe it?", "probe_type": "Response"},
+            {"probe_id": "VIG_P7", "probe_text": "Did you have any expectation about how much time the tool would save?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": "VIG_P6 applies only if a dose arm (T10/T30/T50) was administered. VIG_P7 applies only if the control arm (TX) was administered. The interviewer may also ask 'did you find that easy or difficult to answer?' after the vignette response — classify this as an ad-hoc probe (VIG_PADHOC1). Any follow-up questions about the respondent's reaction to the vignette (concerns about AI accuracy, confidentiality, etc.) are also vignette probes.\n\nCRITICAL BOUNDARY RULE: The VIGNETTE item itself is the interviewer READING the scenario aloud. The respondent_answer for the VIGNETTE should be empty or minimal (e.g. 'respondent listened'). When the interviewer then asks a question like 'how willing would you be to use this tool?' or 'how likely would you be to apply?', the respondent's answer to THAT belongs to the next question item (Q7, Q8, Q-NC2, etc.), NOT to the VIGNETTE. Do not lump post-vignette answers into the VIGNETTE response.\n\nPROBE MATCHING: When the interviewer asks about 'encrypted database' or data security during the vignette discussion, use VIG_P5 — do NOT create a PADHOC ID for it. When the interviewer asks about sharing personal information with a nonprofit or concerns about nonprofit legitimacy, this matches Q11 (AC) or Q-NC5 (NC) — classify under those questions, noting in the 'notes' field that the parent question was covered through a probe rather than asked directly."
+        },
+        {
+          "question_id": "Q7",
+          "question_text": "If you were completing the application described above, which method would you choose?",
+          "response_type": "categorical",
+          "response_options": ["Apply in person at a government office", "Apply by phone", "Apply by paper/mail", "Apply using the government program's existing online website or app", "Use the AI-assisted tool described above", "Not sure"],
+          "routing": "If option 5 (AI tool), proceed to Q7b. Otherwise skip to Q8.",
+          "applies_to": "AC",
+          "cognitive_probes": [
+            {"probe_id": "Q7_P1", "probe_text": "Did your preferred method change after hearing about the AI tool?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q7_P2", "probe_text": "What was the main thing that influenced your choice?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q7_P3", "probe_text": "Was it clear how the AI tool option was different from the existing online website option?", "probe_type": "Comprehension"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q7b",
+          "question_text": "What about this AI tool most influenced your decision to use it? (Rank from 1 to 5)",
+          "response_type": "ranking",
+          "response_options": ["It would save me time on the application process", "It helped me understand what programs I might qualify for", "I could apply without having to go to an office or talk to a caseworker", "It made the process feel less intimidating overall", "Something else"],
+          "condition": "Only if Q7 = option 5",
+          "applies_to": "AC",
+          "cognitive_probes": [
+            {"probe_id": "Q7b_P1", "probe_text": "Was it hard to pick just one reason?", "probe_type": "Response"},
+            {"probe_id": "Q7b_P2", "probe_text": "Were there other reasons that almost made you choose differently?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q8",
+          "question_text": "How willing would you be to use the AI tool to help complete the application?",
+          "response_type": "likert_4",
+          "response_options": ["Very unwilling", "Somewhat unwilling", "Somewhat willing", "Very willing"],
+          "applies_to": "AC",
+          "cognitive_probes": [
+            {"probe_id": "Q8_P1", "probe_text": "Did this question feel different from the one where you chose a method?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q8_P2", "probe_text": "What would make you more willing or less willing?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q9",
+          "question_text": "How confident are you in the choice you just made?",
+          "response_type": "likert_4",
+          "response_options": ["Not at all confident", "Not very confident", "Somewhat confident", "Very confident"],
+          "applies_to": "AC",
+          "cognitive_probes": [
+            {"probe_id": "Q9_P1", "probe_text": "What does 'confident in your choice' mean to you here?", "probe_type": "Comprehension"},
+            {"probe_id": "Q9_P2", "probe_text": "Is there anything that would make you more confident?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q10",
+          "question_text": "How risky do you think it would be to use the AI-assisted tool for something as important as this application?",
+          "response_type": "likert_4",
+          "response_options": ["Not at all risky", "Slightly risky", "Moderately risky", "Extremely risky"],
+          "applies_to": "AC",
+          "cognitive_probes": [
+            {"probe_id": "Q10_P1", "probe_text": "What kind of risk were you thinking about? What could go wrong?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q10_P2", "probe_text": "Did the phrase 'as important as this application' change how you thought about risk?", "probe_type": "Comprehension"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q11",
+          "question_text": "How concerned are you about sharing personal information (such as income, household details, and identification documents) with an AI tool managed by a nonprofit organization?",
+          "response_type": "likert_4",
+          "response_options": ["Not at all concerned", "Slightly concerned", "Moderately concerned", "Very concerned"],
+          "applies_to": "AC",
+          "cognitive_probes": [
+            {"probe_id": "Q11_P1", "probe_text": "What part of 'personal information' concerns you most?", "probe_type": "Think Aloud"},
+            {"probe_id": "Q11_P2", "probe_text": "Did the phrase 'managed by a nonprofit organization' make you more or less concerned compared to if the government managed it?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": "This question may not be asked explicitly. The interviewer often covers this topic through probes during the vignette discussion — e.g. asking about concerns with sharing data, nonprofit legitimacy, or trusting the organization. If the content matches Q11 but arises during the vignette exchange, classify the probe under Q11 and note that Q11 was not asked directly."
+        }
+      ]
+    },
+    {
+      "section_id": "S3_NC",
+      "section_name": "Application-Not-Considering (NC) Track",
+      "applies_to": "NC",
+      "questions": [
+        {
+          "question_id": "Q-NC1",
+          "question_text": "Setting aside how easy or difficult the application process might be, would you say your decision not to apply is based on...",
+          "response_type": "categorical",
+          "response_options": ["The process seems too difficult or time-consuming", "I prefer not to receive government assistance", "Both: the process is hard AND I prefer not to", "Not sure"],
+          "cognitive_probes": [
+            {"probe_id": "NC1_P1", "probe_text": "Can you put this question in your own words?", "probe_type": "Paraphrase"},
+            {"probe_id": "NC1_P2", "probe_text": "How did you interpret 'setting aside how easy or difficult the application process might be'?", "probe_type": "Comprehension"},
+            {"probe_id": "NC1_P3", "probe_text": "Was it hard to choose between the options? Did you feel like more than one applied?", "probe_type": "Think Aloud"},
+            {"probe_id": "NC1_P4", "probe_text": "What does 'I prefer not to receive government assistance' mean to you?", "probe_type": "Comprehension"},
+            {"probe_id": "NC1_P5", "probe_text": "How did you feel about being asked this question?", "probe_type": "Response"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-NC2",
+          "question_text": "After hearing about this AI tool, how likely would you be to apply for a government assistance program you might be eligible for?",
+          "response_type": "likert_4",
+          "response_options": ["Not at all likely", "Not very likely", "Somewhat likely", "Very likely"],
+          "routing": "If not 'Not at all likely' = Shifter, proceed to Q-NC3a. If 'Not at all likely', skip to Q-NC4.",
+          "cognitive_probes": [
+            {"probe_id": "NC2_P1", "probe_text": "Did hearing about the AI tool change how you think about applying?", "probe_type": "Think Aloud"},
+            {"probe_id": "NC2_P2", "probe_text": "What was the most important thing you heard that affected your answer?", "probe_type": "Think Aloud"},
+            {"probe_id": "NC2_P3", "probe_text": "How does this question feel compared to the earlier one about your likelihood of applying?", "probe_type": "Response"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-NC3a",
+          "question_text": "You indicated you might consider applying. If you decided to apply, which method would you most prefer?",
+          "response_type": "categorical",
+          "response_options": ["Apply in person at a government office", "Apply by phone", "Apply by paper/mail", "Apply using the government program's existing online website or app", "Use the AI-assisted tool described above", "Not sure"],
+          "condition": "Shifter sub-block: only if Q-NC2 != 'Not at all likely'",
+          "cognitive_probes": [
+            {"probe_id": "NC3a_P1", "probe_text": "What made you lean toward that method?", "probe_type": "Think Aloud"},
+            {"probe_id": "NC3a_P2", "probe_text": "Was there anything about the AI tool that appealed to you or put you off?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-NC3b",
+          "question_text": "What about hearing about this tool most changed your mind about applying?",
+          "response_type": "categorical",
+          "response_options": ["It would save me time on the application process", "It helped me understand what programs I might qualify for", "I could apply without having to go to an office or talk to a caseworker", "It made the process feel less intimidating overall", "Something else"],
+          "condition": "Shifter sub-block: only if Q-NC2 != 'Not at all likely'",
+          "cognitive_probes": [
+            {"probe_id": "NC3b_P1", "probe_text": "Was there a single moment in the description where you thought 'maybe I would apply'?", "probe_type": "Think Aloud"},
+            {"probe_id": "NC3b_P2", "probe_text": "Was it hard to pick just one reason?", "probe_type": "Response"},
+            {"probe_id": "NC3b_P3", "probe_text": "What does 'less intimidating' mean to you?", "probe_type": "Comprehension"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-NC3c",
+          "question_text": "How willing would you be to use the AI tool described above to help complete the application?",
+          "response_type": "likert_4",
+          "response_options": ["Very unwilling", "Somewhat unwilling", "Somewhat willing", "Very willing"],
+          "condition": "Shifter sub-block",
+          "cognitive_probes": [
+            {"probe_id": "NC3c_P1", "probe_text": "What would make you more or less willing?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-NC3d",
+          "question_text": "How confident are you in the choice you just made?",
+          "response_type": "likert_4",
+          "response_options": ["Not at all confident", "Not very confident", "Somewhat confident", "Very confident"],
+          "condition": "Shifter sub-block",
+          "cognitive_probes": [
+            {"probe_id": "NC3d_P1", "probe_text": "What makes you confident or not confident about this choice?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-NC3e",
+          "question_text": "How risky do you think it would be to use the AI-assisted tool for something as important as this application?",
+          "response_type": "likert_4",
+          "response_options": ["Not at all risky", "Slightly risky", "Moderately risky", "Extremely risky"],
+          "condition": "Shifter sub-block",
+          "cognitive_probes": [
+            {"probe_id": "NC3e_P1", "probe_text": "What kind of risk came to mind?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-NC4",
+          "question_text": "When you think about not applying for benefits you might be eligible for, which of the following best describes how you feel?",
+          "response_type": "categorical",
+          "response_options": ["Relief: I'm glad I don't have to deal with it", "Indifference: I don't really think about it", "Disappointment: I wish I could get the help", "Frustration: I want the help but the process isn't worth it", "Shame: I feel bad about needing help in the first place"],
+          "cognitive_probes": [
+            {"probe_id": "NC4_P1", "probe_text": "Was it easy to find an option that matched how you feel?", "probe_type": "Response"},
+            {"probe_id": "NC4_P2", "probe_text": "Were there any emotions listed that surprised you or that you hadn't considered?", "probe_type": "Think Aloud"},
+            {"probe_id": "NC4_P3", "probe_text": "Did you feel like more than one option applied?", "probe_type": "Think Aloud"},
+            {"probe_id": "NC4_P4", "probe_text": "How did you feel about the word 'shame' being listed as an option?", "probe_type": "Response"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-NC5",
+          "question_text": "How concerned are you about sharing personal information (such as income, household details, and identification documents) with an AI tool managed by a nonprofit organization?",
+          "response_type": "likert_4",
+          "response_options": ["Not at all concerned", "Slightly concerned", "Moderately concerned", "Very concerned"],
+          "cognitive_probes": [
+            {"probe_id": "NC5_P1", "probe_text": "What kind of personal information concerns you most?", "probe_type": "Think Aloud"},
+            {"probe_id": "NC5_P2", "probe_text": "Does 'managed by a nonprofit' change how you feel about sharing information?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": "This question may not be asked explicitly. The interviewer often covers this topic through probes during the vignette discussion — e.g. asking about concerns with sharing data, whether the nonprofit is legitimate, or trusting the organization with personal information. If the content matches Q-NC5 but arises during the vignette exchange, classify the probe under Q-NC5 and note that Q-NC5 was not asked directly. NC5_P2 specifically covers questions about nonprofit legitimacy or trustworthiness."
+        }
+      ]
+    },
+    {
+      "section_id": "S4_CLOSING",
+      "section_name": "Shared Closing Block",
+      "applies_to": "all",
+      "questions": [
+        {
+          "question_id": "Q-C1",
+          "question_text": "What influenced your decision most? (Choose up to 3)",
+          "response_type": "multi_select",
+          "response_options": ["Saving time on the application", "Avoiding mistakes on the application", "Privacy concerns about sharing personal information", "Trust (or distrust) in the organization offering the tool", "Discomfort with AI technology", "Convenience of applying from home without visiting an office", "Wanting help from a real person instead", "Something else"],
+          "cognitive_probes": [
+            {"probe_id": "C1_P1", "probe_text": "Which 'decision' were you thinking about when you answered this?", "probe_type": "Comprehension"},
+            {"probe_id": "C1_P2", "probe_text": "Was it hard to pick just two?", "probe_type": "Response"},
+            {"probe_id": "C1_P3", "probe_text": "Did any of the options overlap in your mind?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-C2",
+          "question_text": "When you heard the description of this AI tool, what did you picture?",
+          "response_type": "categorical",
+          "response_options": ["A simple online form or website", "A chatbot answering questions", "Software that reads documents and fills forms automatically", "Something like TurboTax", "Something like ChatGPT", "A person helping behind the scenes", "Not sure", "Something else"],
+          "cognitive_probes": [
+            {"probe_id": "C2_P1", "probe_text": "Can you describe in more detail what you imagined?", "probe_type": "Think Aloud"},
+            {"probe_id": "C2_P2", "probe_text": "Did the options listed match what you were picturing?", "probe_type": "Response"},
+            {"probe_id": "C2_P3", "probe_text": "Did you know what TurboTax or ChatGPT is? Were those helpful comparisons?", "probe_type": "Comprehension"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-C3",
+          "question_text": "Based on what you read earlier, how much time do you think the AI tool would save you compared to applying without it?",
+          "response_type": "slider_0_100",
+          "cognitive_probes": [
+            {"probe_id": "C3_P1", "probe_text": "How did you come up with that number?", "probe_type": "Think Aloud"},
+            {"probe_id": "C3_P2", "probe_text": "Were you thinking about a specific part of the application process?", "probe_type": "Think Aloud"},
+            {"probe_id": "C3_P3", "probe_text": "Did you remember a specific percentage being mentioned earlier?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-C4",
+          "question_text": "Hypothetically, would you be willing to volunteer for a future experiment studying how people work with an AI tool to more easily access public programs?",
+          "response_type": "binary",
+          "response_options": ["Yes", "No"],
+          "cognitive_probes": [],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "Q-C5a",
+          "question_text": "If so, which programs would be easier to access using an AI tool?",
+          "response_type": "open_ended",
+          "cognitive_probes": [
+            {"probe_id": "C5a_P1", "probe_text": "How do you feel about answering this question?", "probe_type": "Response"},
+            {"probe_id": "C5a_P2", "probe_text": "What does the term 'artificial intelligence' mean to you?", "probe_type": "Comprehension"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "DEMOGRAPHICS",
+          "question_text": "Demographics block: age, gender, race/ethnicity, household income, education, employment status, household size, state of residence",
+          "response_type": "demographics",
+          "cognitive_probes": [],
+          "additional_instructions": "Standard demographic collection. Only probe if respondent expresses confusion or hesitation."
+        },
+        {
+          "question_id": "MC1",
+          "question_text": "In the description you read earlier, was a specific percentage of time savings mentioned for using the AI tool?",
+          "response_type": "categorical",
+          "response_options": ["Yes, a specific percentage was mentioned", "No, no specific percentage was mentioned", "I don't remember"],
+          "cognitive_probes": [
+            {"probe_id": "MC1_P1", "probe_text": "How confident are you in your answer?", "probe_type": "Response"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "MC2",
+          "question_text": "What percentage of time savings was mentioned?",
+          "response_type": "categorical",
+          "response_options": ["About 10%", "About 25%", "About 30%", "About 50%", "I don't remember"],
+          "condition": "Only if MC1 = Yes",
+          "cognitive_probes": [
+            {"probe_id": "MC2_P1", "probe_text": "Are you remembering or guessing?", "probe_type": "Think Aloud"},
+            {"probe_id": "MC2_P2", "probe_text": "Was it easy or hard to recall?", "probe_type": "Response"}
+          ],
+          "additional_instructions": ""
+        },
+        {
+          "question_id": "FINAL",
+          "question_text": "Is there anything about these questions that was confusing, unclear, or that you think could be improved?",
+          "response_type": "open_ended",
+          "cognitive_probes": [
+            {"probe_id": "FINAL_P1", "probe_text": "Were there any questions where you weren't sure what we were asking?", "probe_type": "Think Aloud"},
+            {"probe_id": "FINAL_P2", "probe_text": "Were there any questions that made you uncomfortable?", "probe_type": "Response"},
+            {"probe_id": "FINAL_P3", "probe_text": "Is there anything important about your experience with government programs or AI that we didn't ask about?", "probe_type": "Think Aloud"}
+          ],
+          "additional_instructions": ""
+        }
+      ]
+    }
+  ]
+}

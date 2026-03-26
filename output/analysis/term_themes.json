@@ -1,0 +1,445 @@
+[
+  {
+    "term": "AI / Artificial Intelligence",
+    "n_probes": 84,
+    "n_interviews": 11,
+    "themes": [
+      {
+        "label": "Technical Understanding - Machine Learning",
+        "definition": "AI understood as machine learning, computer algorithms, and data-driven decision making systems with technical sophistication.",
+        "interviews": [
+          "l69qvxki",
+          "osM58QEC"
+        ],
+        "n_respondents": 2,
+        "alignment": "aligned",
+        "representative_quote": "Machine learning. Algorithms that learn from data and make decisions."
+      },
+      {
+        "label": "Simple Computer/Online Systems",
+        "definition": "AI conceptualized as basic computer or online applications, lacking understanding of advanced capabilities.",
+        "interviews": [
+          "kUajyL5y",
+          "x9bgu10a"
+        ],
+        "n_respondents": 2,
+        "alignment": "partial",
+        "representative_quote": "Like a computer sort of thing, doing stuff online like applications."
+      },
+      {
+        "label": "Robot/Physical Machine",
+        "definition": "AI envisioned as physical robots or automated machines, reflecting popular culture representations.",
+        "interviews": [
+          "9fFlTnya"
+        ],
+        "n_respondents": 1,
+        "alignment": "partial",
+        "representative_quote": "Robot"
+      },
+      {
+        "label": "Personal Assistant Technology",
+        "definition": "AI seen as helpful personal technology like voice assistants that provide companionship and convenience.",
+        "interviews": [
+          "BLvH1EWE"
+        ],
+        "n_respondents": 1,
+        "alignment": "aligned",
+        "representative_quote": "Voice saying 'Good morning, Sylvia' instead of just an alarm."
+      },
+      {
+        "label": "Mysterious/Omnipresent Cloud",
+        "definition": "AI perceived as an unclear, omnipresent system that operates in ways that are difficult to understand or control.",
+        "interviews": [
+          "plPW1Zf1"
+        ],
+        "n_respondents": 1,
+        "alignment": "partial",
+        "representative_quote": "Crazy cloud I don't understand, omnipresent but hard to know what it's doing."
+      },
+      {
+        "label": "Pop Culture References",
+        "definition": "AI understanding influenced by science fiction movies and entertainment media, often with apocalyptic concerns.",
+        "interviews": [
+          "l69qvxki"
+        ],
+        "n_respondents": 1,
+        "alignment": "misaligned",
+        "representative_quote": "Unless it comes up like Terminator, what are we gonna do anyway?"
+      },
+      {
+        "label": "Tool with Dual Potential",
+        "definition": "AI viewed as a neutral tool that can be beneficial or harmful depending on implementation and use.",
+        "interviews": [
+          "osM58QEC",
+          "YTQr8m03"
+        ],
+        "n_respondents": 2,
+        "alignment": "aligned",
+        "representative_quote": "Like any tool, can be used for good or bad depending on who's using it."
+      }
+    ],
+    "overall_understanding": "Respondents showed varied understanding of AI, ranging from technically sophisticated to basic misconceptions. Most held neutral attitudes, recognizing both potential benefits and risks.",
+    "measurement_error_risk": "medium",
+    "risk_explanation": "While some respondents demonstrated good technical understanding, others had limited or pop culture-influenced conceptions that could affect their evaluation of AI tools for government services",
+    "wording_recommendations": [
+      "Consider defining AI as 'computer systems that can help fill out forms and answer questions automatically'",
+      "Provide concrete examples like 'similar to chatbots or online assistants'",
+      "Avoid standalone 'AI' term without context or explanation"
+    ]
+  },
+  {
+    "term": "Caseworker",
+    "n_probes": 3,
+    "n_interviews": 2,
+    "themes": [
+      {
+        "label": "Human Support Professional",
+        "definition": "A named individual who provides personalized assistance with government assistance applications through direct contact methods like phone calls or in-person visits.",
+        "interviews": [
+          "YTQr8m03"
+        ],
+        "n_respondents": 1,
+        "alignment": "aligned",
+        "representative_quote": "named caseworkers you could call or visit"
+      },
+      {
+        "label": "In-Person vs Remote Distinction",
+        "definition": "Understanding that caseworkers can operate in different modes - either requiring physical presence at government offices or working remotely through online systems.",
+        "interviews": [
+          "YTQr8m03"
+        ],
+        "n_respondents": 1,
+        "alignment": "aligned",
+        "representative_quote": "in-person applications with human caseworkers versus remote caseworkers"
+      },
+      {
+        "label": "No Recognition",
+        "definition": "Complete lack of understanding or recognition of what caseworkers or similar government assistance personnel represent.",
+        "interviews": [
+          "x9bgu10a"
+        ],
+        "n_respondents": 1,
+        "alignment": "misaligned",
+        "representative_quote": "No one"
+      }
+    ],
+    "overall_understanding": "Understanding of 'caseworker' is mixed, with one respondent demonstrating clear comprehension of the role as human support professionals in government assistance programs, while another showed no recognition of the term or concept.",
+    "measurement_error_risk": "medium",
+    "risk_explanation": "One respondent had no understanding of the term, suggesting potential comprehension issues that could affect survey responses about AI replacing caseworker interactions",
+    "wording_recommendations": [
+      "Define caseworker explicitly as 'government assistance program staff who help with applications'",
+      "Consider using more accessible terms like 'program staff' or 'assistance workers'"
+    ]
+  },
+  {
+    "term": "Encrypted Database",
+    "n_probes": 11,
+    "n_interviews": 5,
+    "themes": [
+      {
+        "label": "General Security/Privacy Protection",
+        "definition": "Understanding that encryption provides some level of data protection and confidentiality, without specific technical knowledge of how it works.",
+        "interviews": [
+          "YTQr8m03",
+          "plPW1Zf1"
+        ],
+        "n_respondents": 2,
+        "alignment": "aligned",
+        "representative_quote": "protecting the confidentiality of my information"
+      },
+      {
+        "label": "Trust Through Legitimacy",
+        "definition": "Focus on whether the organization using the encrypted database is legitimate or government-affiliated, rather than on the encryption itself.",
+        "interviews": [
+          "YTQr8m03",
+          "osM58QEC"
+        ],
+        "n_respondents": 2,
+        "alignment": "partial",
+        "representative_quote": "if it's a legitimate nonprofit and encrypted, would probably trust it"
+      },
+      {
+        "label": "Foreign Access Concerns",
+        "definition": "Fear that encrypted databases could still allow unauthorized foreign access to personal information.",
+        "interviews": [
+          "tN9tpbDh"
+        ],
+        "n_respondents": 1,
+        "alignment": "misaligned",
+        "representative_quote": "getting connected to someone in Indonesia who could access all information"
+      },
+      {
+        "label": "Technology Reliability Concerns",
+        "definition": "Worry about the accuracy and reliability of AI systems handling encrypted data, beyond just security concerns.",
+        "interviews": [
+          "plPW1Zf1"
+        ],
+        "n_respondents": 1,
+        "alignment": "partial",
+        "representative_quote": "AI isn't foolproof, want to make sure tool was rigorous"
+      }
+    ],
+    "overall_understanding": "Most respondents had a general understanding that encryption provides data protection, but lacked technical specifics. Understanding was often conflated with organizational trust and broader technology concerns.",
+    "measurement_error_risk": "medium",
+    "risk_explanation": "While some respondents understood the basic protective function, others had significant misconceptions about encryption's capabilities or focused on unrelated factors like organizational legitimacy",
+    "wording_recommendations": [
+      "Add brief explanation: 'encrypted database (secured so only authorized people can access your information)'",
+      "Consider separating questions about data security from organizational trust",
+      "Test whether 'secure database' is better understood than 'encrypted database'"
+    ]
+  },
+  {
+    "term": "Government Programs",
+    "n_probes": 72,
+    "n_interviews": 11,
+    "themes": [
+      {
+        "label": "Specific Program Names",
+        "definition": "Understanding government programs as specific named benefits like SNAP, Medicaid, TANF, WIC, SSI, and Section 8 housing assistance. Respondents demonstrate clear knowledge of program acronyms and purposes.",
+        "interviews": [
+          "5W3JUqT9",
+          "9fFlTnya",
+          "BLvH1EWE",
+          "YTQr8m03",
+          "kUajyL5y",
+          "l69qvxki",
+          "osM58QEC",
+          "plPW1Zf1",
+          "tN9tpbDh",
+          "tVdkfpiF",
+          "x9bgu10a"
+        ],
+        "n_respondents": 11,
+        "alignment": "aligned",
+        "representative_quote": "I'm familiar with the two programs I've utilized"
+      },
+      {
+        "label": "Government as Umbrella Authority",
+        "definition": "Conceptualizing government programs as any benefit or assistance where 'government is behind everything' and provides help to people in need.",
+        "interviews": [
+          "tN9tpbDh",
+          "osM58QEC"
+        ],
+        "n_respondents": 2,
+        "alignment": "aligned",
+        "representative_quote": "Government is behind everything, if getting benefit then government helping"
+      },
+      {
+        "label": "DSS as Primary Interface",
+        "definition": "Understanding government programs primarily through the Department of Social Services (DSS) as the main agency and location for accessing multiple benefits simultaneously.",
+        "interviews": [
+          "BLvH1EWE",
+          "osM58QEC",
+          "tVdkfpiF",
+          "x9bgu10a"
+        ],
+        "n_respondents": 4,
+        "alignment": "aligned",
+        "representative_quote": "You just go down to DSS and fill out paperwork"
+      },
+      {
+        "label": "Federal vs State Distinction",
+        "definition": "Recognizing different levels of government programs, with federal programs like SSI being more difficult than state programs like EBT/SNAP.",
+        "interviews": [
+          "tVdkfpiF"
+        ],
+        "n_respondents": 1,
+        "alignment": "aligned",
+        "representative_quote": "SSI is federal, EBT is state, so it's easier to get"
+      },
+      {
+        "label": "Beyond Traditional Benefits",
+        "definition": "Including community-based assistance like food banks, diaper pantries, and job placement programs as part of government programs or related services.",
+        "interviews": [
+          "kUajyL5y",
+          "plPW1Zf1",
+          "x9bgu10a"
+        ],
+        "n_respondents": 3,
+        "alignment": "partial",
+        "representative_quote": "They do diaper pantry, that's a pretty good program too"
+      },
+      {
+        "label": "Systemic Barriers and Dysfunction",
+        "definition": "Understanding government programs through experiences of bureaucratic problems, miscommunication, staff issues, and system failures that create obstacles to access.",
+        "interviews": [
+          "BLvH1EWE",
+          "osM58QEC",
+          "l69qvxki",
+          "x9bgu10a"
+        ],
+        "n_respondents": 4,
+        "alignment": "aligned",
+        "representative_quote": "Staff who process applications, that's the hard part"
+      }
+    ],
+    "overall_understanding": "Respondents demonstrate strong understanding of government programs as specific named benefits administered primarily through DSS. They clearly distinguish between different programs and understand eligibility requirements, though some include community services in their conceptualization.",
+    "measurement_error_risk": "low",
+    "risk_explanation": "All respondents correctly identified government programs as intended, with clear knowledge of specific program names, purposes, and administrative structures. Minor variation in including community services is unlikely to affect survey responses about core government assistance programs.",
+    "wording_recommendations": [
+      "Consider providing examples like 'such as SNAP, Medicaid, TANF, or housing assistance' to maintain clarity",
+      "Specify 'government assistance programs' if excluding community-based services is important"
+    ]
+  },
+  {
+    "term": "Nonprofit",
+    "n_probes": 15,
+    "n_interviews": 9,
+    "themes": [
+      {
+        "label": "Non-monetary mission",
+        "definition": "Understanding nonprofits as organizations that operate without profit motive or monetary gain as their primary purpose.",
+        "interviews": [
+          "osM58QEC"
+        ],
+        "n_respondents": 1,
+        "alignment": "aligned",
+        "representative_quote": "it's not for money, it's not for monetary gain"
+      },
+      {
+        "label": "Legitimacy requires verification",
+        "definition": "Belief that nonprofit status must be independently verified through research, reviews, or official channels before trusting the organization.",
+        "interviews": [
+          "YTQr8m03",
+          "BLvH1EWE",
+          "tN9tpbDh"
+        ],
+        "n_respondents": 3,
+        "alignment": "aligned",
+        "representative_quote": "look them up online for reviews, call civic center"
+      },
+      {
+        "label": "Door-to-door skepticism",
+        "definition": "Strong distrust of nonprofit representatives who make unsolicited contact, particularly door-to-door visits, viewing them as potentially fraudulent.",
+        "interviews": [
+          "5W3JUqT9",
+          "l69qvxki",
+          "tN9tpbDh"
+        ],
+        "n_respondents": 3,
+        "alignment": "partial",
+        "representative_quote": "anybody comes to the door, get the hell out of here"
+      },
+      {
+        "label": "Trust neutrality",
+        "definition": "Nonprofit endorsement neither increases nor decreases trust in services, with some respondents indifferent to organizational type.",
+        "interviews": [
+          "BLvH1EWE",
+          "osM58QEC",
+          "x9bgu10a"
+        ],
+        "n_respondents": 3,
+        "alignment": "partial",
+        "representative_quote": "It would be neutral"
+      },
+      {
+        "label": "Community service expectation",
+        "definition": "Expectation that nonprofits should provide legitimate community assistance, particularly for vulnerable populations like the elderly.",
+        "interviews": [
+          "YTQr8m03"
+        ],
+        "n_respondents": 1,
+        "alignment": "aligned",
+        "representative_quote": "thinks it would be great for elderly on fixed incomes"
+      }
+    ],
+    "overall_understanding": "Respondents generally understood nonprofits as non-profit organizations, but showed significant skepticism about unsolicited contact methods. Many emphasized the need to verify legitimacy regardless of nonprofit status.",
+    "measurement_error_risk": "medium",
+    "risk_explanation": "While basic understanding exists, strong skepticism toward nonprofit outreach methods and neutral trust responses suggest the nonprofit framing may not provide the intended credibility boost",
+    "wording_recommendations": [
+      "Specify 'established local nonprofit' rather than just 'nonprofit'",
+      "Include verification methods (e.g., 'nonprofit you can look up online')",
+      "Consider alternative trusted entities like community centers or government agencies",
+      "Avoid door-to-door scenarios which trigger scam concerns"
+    ]
+  },
+  {
+    "term": "Recertify",
+    "n_probes": 9,
+    "n_interviews": 4,
+    "themes": [
+      {
+        "label": "Periodic eligibility review",
+        "definition": "Understanding recertification as a regular process where the government reviews whether someone still qualifies for benefits, typically every few years.",
+        "interviews": [
+          "tVdkfpiF"
+        ],
+        "n_respondents": 1,
+        "alignment": "aligned",
+        "representative_quote": "They send paperwork every two or three years to see if still eligible"
+      },
+      {
+        "label": "Repetitive application burden",
+        "definition": "Viewing recertification as an unnecessarily complicated, repetitive process that duplicates information already provided, creating administrative hassle.",
+        "interviews": [
+          "osM58QEC"
+        ],
+        "n_respondents": 1,
+        "alignment": "partial",
+        "representative_quote": "Whole packet again every year even if nothing has changed"
+      },
+      {
+        "label": "Missed deadline consequences",
+        "definition": "Understanding recertification as a time-sensitive requirement that can result in loss of benefits if deadlines are missed.",
+        "interviews": [
+          "YTQr8m03"
+        ],
+        "n_respondents": 1,
+        "alignment": "aligned",
+        "representative_quote": "Jolene missed recertification"
+      },
+      {
+        "label": "Routine familiarity",
+        "definition": "Treating recertification as a familiar, expected process that beneficiaries become accustomed to over time.",
+        "interviews": [
+          "9fFlTnya",
+          "tVdkfpiF"
+        ],
+        "n_respondents": 2,
+        "alignment": "aligned",
+        "representative_quote": "Just recertify and everything's good for a couple years"
+      }
+    ],
+    "overall_understanding": "Respondents generally understood recertification correctly as a periodic review process for maintaining benefits eligibility. Most recognized it as routine but some emphasized the administrative burden involved.",
+    "measurement_error_risk": "low",
+    "risk_explanation": "Strong alignment with intended meaning across multiple interviews, though some frustration with process complexity",
+    "wording_recommendations": [
+      "Consider adding brief definition like 'renew your eligibility'",
+      "Acknowledge the time commitment involved in recertification processes"
+    ]
+  },
+  {
+    "term": "Welfare",
+    "n_probes": 2,
+    "n_interviews": 2,
+    "themes": [
+      {
+        "label": "Stigmatized terminology reaction",
+        "definition": "Respondents have a negative or uncomfortable reaction to the term 'welfare' itself, suggesting the word carries social stigma.",
+        "interviews": [
+          "9fFlTnya"
+        ],
+        "n_respondents": 1,
+        "alignment": "partial",
+        "representative_quote": "respondent reacted to welfare terminology"
+      },
+      {
+        "label": "Institutional service delivery system",
+        "definition": "Understanding welfare as a formal government service system with physical offices, designated staff, and structured processes for delivering assistance.",
+        "interviews": [
+          "YTQr8m03"
+        ],
+        "n_respondents": 1,
+        "alignment": "aligned",
+        "representative_quote": "welfare offices, with named caseworkers you could call or visit"
+      }
+    ],
+    "overall_understanding": "Respondents show mixed understanding - one focuses on the service delivery infrastructure while another appears to have negative reactions to the terminology itself. The limited data suggests potential stigma around the term.",
+    "measurement_error_risk": "medium",
+    "risk_explanation": "The apparent negative reaction to 'welfare' terminology could bias responses or cause respondent discomfort, affecting data quality",
+    "wording_recommendations": [
+      "Consider using 'government assistance programs' or 'public benefits' instead of 'welfare'",
+      "Test alternative terminology to reduce potential stigma effects"
+    ]
+  }
+]

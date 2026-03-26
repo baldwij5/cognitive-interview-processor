@@ -1,0 +1,2763 @@
+[
+  {
+    "probe_index": 1,
+    "probe_id": "Q2c_PADHOC5",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about temporary assistance (TA) programs, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha, yeah. So that's really helpful. And then would you mind kind of telling me a little bit more about your experience with TA? So I know that you said that you had food stamps first, and then you applied for TA as well. Is that right?",
+    "respondent_answer": "Yeah, I tried to apply for TA, and they keep on denying me. They denied me."
+  },
+  {
+    "probe_index": 2,
+    "probe_id": "Q2c_PADHOC11",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about Social Security benefits, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha. Can you tell me\u2014so you said that you also received Social Security? Is that right?",
+    "respondent_answer": "Yes."
+  },
+  {
+    "probe_index": 3,
+    "probe_id": "Q2c_PADHOC15",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about government program applications, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, great. So you receive food stamps. You also have kind of been receiving Social Security. And so you said you applied for TA, and it's been denied. Have you ever applied for any other program that has\u2014your application has been denied?",
+    "respondent_answer": "Just TA."
+  },
+  {
+    "probe_index": 4,
+    "probe_id": "Q3b_PADHOC",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about communication methods (email/phone), not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Okay, yeah. What about an email or something?",
+    "respondent_answer": "Maybe over emails. Email or phone call."
+  },
+  {
+    "probe_index": 5,
+    "probe_id": "Q2c_P2",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Audio unclear but discussion appears to be about government support programs, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So then I asked a question about government support programs. So when I said 'government support programs,' is that something\u2014I know it's kind of a strange question, but what does that kind of mean to you? A government support program? Any kind of feelings or anything about that phrase?",
+    "respondent_answer": "Audio unclear - respondent gave perspective on the term"
+  },
+  {
+    "probe_index": 6,
+    "probe_id": "Q2c_PADHOC8",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about government programs (SNAP, Medicaid), not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And so you mentioned SNAP. And I think I asked this before, but just to be clear, there's no other programs that you also use. It's only SNAP. So for example, you don't use temporary assistance or Medicaid or anything?",
+    "respondent_answer": "No"
+  },
+  {
+    "probe_index": 7,
+    "probe_id": "VIG_PADHOC",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "medium",
+    "reasoning": "Audio unclear, cannot determine respondent's understanding of AI from the response.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So then I used the word 'AI tool' or 'AI.' Can you kind of give me, you know, maybe like a positive, negative or neutral feeling you have associated with that word?",
+    "respondent_answer": "Audio unclear - respondent gave feelings about AI"
+  },
+  {
+    "probe_index": 8,
+    "probe_id": "Q1b_P1",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "Robot/Physical Machine"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent directly answers 'Robot' when asked to describe AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "And so when I say 'artificial intelligence' or 'AI,' can you maybe describe to me how you envision what that is, or what it does?",
+    "respondent_answer": "Robot"
+  },
+  {
+    "probe_index": 9,
+    "probe_id": "Q1b_PADHOC",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response doesn't reveal understanding of AI, just states they don't use it.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Do you use AI at all?",
+    "respondent_answer": "No"
+  },
+  {
+    "probe_index": 10,
+    "probe_id": "Q11_PADHOC2",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about communication preferences, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then what about a phone call or an email? Would that change at all?",
+    "respondent_answer": "No"
+  },
+  {
+    "probe_index": 11,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about government program application difficulties, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So can you kind of tell me a little bit about\u2014between applying for Medicaid and applying for SNAP, which one of those programs was maybe more difficult to apply for? Was Medicaid more difficult to get, or was SNAP more difficult to get?",
+    "respondent_answer": "The most difficult to get, believe it or not, is SNAP. I'm there right now. I've been dealing with DSS since December 2025. I've been for the last 90 days dealing with extreme hardship with DSS."
+  },
+  {
+    "probe_index": 12,
+    "probe_id": "Q2c_PADHOC2",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about SNAP application process and staff issues, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So, can you kind of walk me through\u2014for SNAP, kind of tell me when you first decided that you were going to apply for SNAP, and then just kind of walk me through from the beginning to now, what that application process was like?",
+    "respondent_answer": "The application by yourself is\u2014well, you have to fill out 22 pages with a lot of questions. But that part is not the hard part. The part is when it comes to the staff who process the application. [Detailed description of issues with DSS staff removing benefits without consent]"
+  },
+  {
+    "probe_index": 13,
+    "probe_id": "Q2c_PADHOC3",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about legal action regarding government staff misconduct, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha. So you're saying that actually filling out that application, even though it's long, it's not the worst part. It's the most difficult part is the staff who were signing things without your consent, and were doing things that were considered illegal. Is that right?",
+    "respondent_answer": "I'm filing right now to get a fair hearing with Albany. I sent all documentation, but I have a copy here with myself, because it's illegal under human rights. [Extended response about rights violations and legal action]"
+  },
+  {
+    "probe_index": 14,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about public insurance coverage changes, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha. Okay, yeah, that's really helpful. And so thank you for sharing that. So that was kind of for SNAP. I know this is kind of a separate thing, but did you also have a similar experience with Medicaid and with getting public insurance?",
+    "respondent_answer": "With public insurance, I will see it like a Wall Street game. You have to pay attention all the time. Things change, and sometimes they cover one thing, and then three months later they don't cover it no more."
+  },
+  {
+    "probe_index": 15,
+    "probe_id": "Q2c_PADHOC5",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about insurance communication and DSS issues, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "And so do you think that they\u2014you said that you need to pay attention all the time, and that they're kind of switching what they cover. So do they tell you, or do they communicate that with you? Or is that something where you need to maybe talk to them and kind of pursue it on your own?",
+    "respondent_answer": "That is absolutely right. You have to pursue it by your own, and most likely, you find out by surprise when they don't cover that procedure. [Extended response about insurance complexity and comparison to DSS]"
+  },
+  {
+    "probe_index": 16,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about timeline of DSS issues and legal action, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, can you tell me\u2014you mentioned, you just said that people at DSS are sneaky. And you're saying that they're the ones who were removing consent without signatures, and then they're also the ones who are kind of moving things around. Is that something where\u2014how long have you been experiencing that? Has that been since you've been interacting with the DSS for government programs, or has that been recently?",
+    "respondent_answer": "In front of me right now, starting in December. I mean in December, but in January, they did it without my consent and signature. [Extended detailed response about timeline of issues and legal action]"
+  },
+  {
+    "probe_index": 17,
+    "probe_id": "Q2c_PADHOC7",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about administrative hearing process location, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Gotcha. Yeah, that is helpful. I appreciate you letting me know that. And so you said right now that you are currently in Albany right now, or you've just been communicating with Albany?",
+    "respondent_answer": "I'm in Syracuse at present. But to do that litigation, you need to fill out a form. I did it in January, and now I did it again now in February. But you have to send it to the Office of Administrative Hearings, which is an Office of Temporary and Disability Assistance, but is located in Albany, New York."
+  },
+  {
+    "probe_index": 18,
+    "probe_id": "VIG_PADHOC1",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about websites and internet access, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Yeah, no, yes. So my question is, I used the word 'website,' so does that bring out like a positive or a negative emotion for you?",
+    "respondent_answer": "For me, I've been there before with the Medicaid. It will be negative. Sometimes, not all the time. Because it's up to the personal circumstance of the person. In my personal circumstance sometimes, I worked a year with no internet in this building, a year."
+  },
+  {
+    "probe_index": 19,
+    "probe_id": "Q1b_P1",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "Personal Assistant Technology"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent describes AI as a voice assistant that says 'Good morning' and provides companionship.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "Okay. Can you give me\u2014is that something where, is that a positive or negative or neutral emotion when you think about AI?",
+    "respondent_answer": "I don't have too much interaction yet, but I believe, for example, I was checking like six months ago. I live by myself and the artificial intelligence saying, 'What about if somebody says good morning to you, set up in your smartphone, trying to feel like a good human, wake up somebody,' instead of just an alarm in your phone. It's literally a voice saying, 'Good morning, Sylvia.' And I think I would like that."
+  },
+  {
+    "probe_index": 20,
+    "probe_id": "Q11_PADHOC1",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about trust in nonprofit recommendations, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And so then the other thing too that I mentioned in the short story is that the person kind of telling you about the website was from a nonprofit. So my question is, if somebody approached you from a nonprofit and said that they had a website that can try to make your application easier, would that make you trust the website more, or not, or would it be neutral?",
+    "respondent_answer": "It would be neutral."
+  },
+  {
+    "probe_index": 21,
+    "probe_id": "Q3b_PADHOC",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about social connections and trust, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay. And so you said that you mentioned you would reach out to like a family member or a friend. Is there anybody else that you talk to or that you communicate with where if they recommended using this kind of service, that you would trust them?",
+    "respondent_answer": "Well, I know talking to them\u2014the example was hypothetically, because I really don't have no family. I live by myself. [Extended response about lack of social connections and difficulty trusting due to past experiences]"
+  },
+  {
+    "probe_index": 22,
+    "probe_id": "VIG_PADHOC4",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Tool with Dual Potential"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent views AI as potentially amazing tool but acknowledges need for proper implementation and testing.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So another thing I mentioned was that the website would use AI or artificial intelligence. Do you have any thoughts about AI being used for this kind of thing?",
+    "respondent_answer": "Thinks there will be a learning curve, could be an amazing tool but needs implementation and case studies to see if it works since it's new."
+  },
+  {
+    "probe_index": 23,
+    "probe_id": "Q-C4_PADHOC3",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about peer advocate certification, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And are you\u2014is that like an official title? Like, are you a peer advocate? Or is it just something where you do this thing?",
+    "respondent_answer": "It's an official title - can get state licensed as a certified recovery peer advocate (CRPA), also available for mental health and family, suggests civic center could benefit from having peers."
+  },
+  {
+    "probe_index": 24,
+    "probe_id": "VIG_PADHOC5",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about community outreach and peer advocates, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "I want to ask you a question about kind of community and trust building. So in the short story, I mentioned that there was like a representative from a nonprofit kind of shows up at your door... does that sound feasible, or does that sound like something that could happen? But, you know, kind of two is, if there was somebody trying to work with people to help them apply for government programs, then what would that look like to you?",
+    "respondent_answer": "Questions how they'd know to come to your door, thinks it would be great for elderly on fixed incomes, suggests having peer advocates at civic centers who can see what people need and ask the right questions that AI might miss."
+  },
+  {
+    "probe_index": 25,
+    "probe_id": "Q2c_PADHOC5",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Discussion is about WIC application process preferences, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So you said it was really easy. Did you also go to the WIC office? Or did you do mostly things online or in person? Or how'd that work for you?",
+    "respondent_answer": "I did it in person. I feel like doing a lot of these applications and stuff is just easier in person than anything."
+  },
+  {
+    "probe_index": 26,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response discusses application methods for government benefits with no mention of AI concepts.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So did you also apply to Medicaid and unemployment in person as well?",
+    "respondent_answer": "Yeah, I did that with Medicaid. I applied while I did SNAP. And unemployment, I did try over the phone, but that was more difficult. And then I just went in person because I figured I could get a lot more done, and if I had any questions I could ask."
+  },
+  {
+    "probe_index": 27,
+    "probe_id": "Q2c_PADHOC7",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response compares difficulty of different government programs with no AI content.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And then so you said that SNAP was probably the most difficult. But would you say\u2014and I don't want to put words in your mouth\u2014but you said WIC was the easiest, or were any of the other ones less easy?",
+    "respondent_answer": "Unemployment and WIC were the easiest. SNAP is easy. It's just like I said before, the questions they asked in the application just seem repetitive to me."
+  },
+  {
+    "probe_index": 28,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response describes thought process about government programs with no AI discussion.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then when I asked you that question about if you have participated in a government support program\u2014I know it's a bit strange\u2014but can you just kind of maybe walk me through your thought process of how you answered that question?",
+    "respondent_answer": "Sort of. I don't really know how to explain it. It just came to my mind, really. I don't know. I don't know how to explain that."
+  },
+  {
+    "probe_index": 29,
+    "probe_id": "Q2c_PADHOC9",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about food bank preferences contains no AI-related content.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Is there a certain kind of food that you kind of gravitate towards at the food bank, or do you only take what they provide?",
+    "respondent_answer": "I take whatever they give us. I'm not very picky. I take whatever\u2014meat, vegetables, all that type of stuff. I'm not picky."
+  },
+  {
+    "probe_index": 30,
+    "probe_id": "Q1b_P1",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "Simple Computer/Online Systems"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent describes AI as 'computer sort of thing' and 'online applications,' showing basic understanding without advanced technical concepts.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "So what do you think\u2014or when I say artificial intelligence or AI, what do you understand by artificial intelligence?",
+    "respondent_answer": "I mean, I know it's like kind of like a computer sort of thing. I don't really get into specifics, but I know it's more of like, you know, online, like doing stuff more online, like applications and stuff like that."
+  },
+  {
+    "probe_index": 31,
+    "probe_id": "Q1b_PADHOC1",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Single word response 'Neutral' provides no insight into AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "When I say AI or artificial intelligence, does that have like a positive meaning to you or a negative meaning to you?",
+    "respondent_answer": "Neutral."
+  },
+  {
+    "probe_index": 32,
+    "probe_id": "VIG_PADHOC1",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Brief 'no' response doesn't reveal any understanding of AI concepts.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Do you think that if I change the name of the tool from an AI tool to a website, that you would feel differently?",
+    "respondent_answer": "Hmm, no."
+  },
+  {
+    "probe_index": 33,
+    "probe_id": "VIG_PADHOC2",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response focuses on preference for in-person interaction without discussing AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Can you tell me why? Is there a reason for that, or just no?",
+    "respondent_answer": "No, there's no reason. Like I said, it's just sometimes a lot of this stuff is just easier in person."
+  },
+  {
+    "probe_index": 34,
+    "probe_id": "Q11_PADHOC1",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about communication preferences contains no AI-related content.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Would it be better if the nonprofit went to your door, or if they sent you an email or maybe a text message or something?",
+    "respondent_answer": "Probably email or text."
+  },
+  {
+    "probe_index": 35,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Detailed response about SNAP application timeline with no AI discussion.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So, I'm going to break this down, maybe into like three different sections, right? So there's the first one you tried to get access on your phone. The second being when you called the office and you said that it didn't go very well. And then the third part where you went in and then got immediately your temporary card. So you said it took about a month. So like, how long were each of those phases? Do you think? Like, the phone phase, the call phase, and then the in-person phase?",
+    "respondent_answer": "The phone phase was probably for three days, messing around on my phone and not being able to figure it out. And then I called, and they're like, 'Bam, yo.' Because all I wanted was temporary\u2014all I wanted was temporary assistance to begin with, which I don't know if I've received yet. They still haven't made their decision on that, I guess yet. But the lady talked me into the SNAP benefits pretty much. And so I was\u2014she's like, 'I'm gonna send you a temporary card. You'll get that quick. You know, you're not gonna go hungry or whatever.' And I waited for a card that never\u2014still hasn't arrived in the mail. And I waited for that up until, like I said, last week, and I went\u2014or she told me I need a divorce decree. I thought that was temporary assistance, probably not as I'm thinking about it. But so that part was probably two weeks on the phone, maybe three weeks almost, and then I never received anything in the mail. So I just went in person with my divorce decree in hand, and just handed it in. Like I said, I was there maybe two hours, and it wasn't that busy."
+  },
+  {
+    "probe_index": 36,
+    "probe_id": "Q2c_PADHOC3",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response discusses website navigation difficulties without relating to AI concepts.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So it sounds like the process on the phone\u2014using the phone, like I guess the website\u2014that was something that was kind of difficult. And you said that was like lengthy and you didn't understand. So like, were they not clear about the instructions, or was it kind of like loading issues, or was it just kind of hard to navigate?",
+    "respondent_answer": "I think it was mostly hard to navigate, but then there was like so much information on one page to have on a phone\u2014accidentally hit your back button or something, and it's all gone. It's just not\u2014I mean, somebody, they could do that part better, you know, where technology is. I think a lot of it was explained fine, like it's just like any other form, you know, like name here, whatever there. But when I switched to like having to do things for like other people who live in the house, or stuff like that, at least on the phone, it's so much information that you never even knew about people. You know, it's weird, though."
+  },
+  {
+    "probe_index": 37,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about uncomfortable questions on application forms contains no AI content.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Can you give me like an example?",
+    "respondent_answer": "It wasn't anything like personal or anything. It's just like\u2014I don't know. When you have a roommate, I don't care how much they make in a year or whatever, as long as they pay their rent. You know what I mean? Those kinds of questions that now I gotta ask whoever else, just because I'm struggling a little bit. I don't know. That was uncomfortable. Why do I gotta go out of my way if this guy is not\u2014you know? I mean, I don't know. I don't really know how to explain that. I hope I'm not making myself\u2014trying to do it, but it was weird."
+  },
+  {
+    "probe_index": 38,
+    "probe_id": "Q1b_PADHOC",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "Tool with Dual Potential",
+      "Pop Culture References"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent shows AI as potentially helpful ('make things easier') but references Terminator, indicating both tool potential and pop culture influence.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "I used the word 'AI' in that question. So do you have any positive, negative feelings about AI, or just kind of like a neutral feeling about that word or that phrase?",
+    "respondent_answer": "I mess around with it. Sometimes it's fun. It's cool, learning. If it can help make things easier, cool. Unless it comes up like Terminator. Then I mean, what are we gonna do anyway?"
+  },
+  {
+    "probe_index": 39,
+    "probe_id": "Q1b_CORRECTED",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "Technical Understanding - Machine Learning"
+    ],
+    "confidence": "high",
+    "reasoning": "Response explicitly mentions 'machine learning' and 'Turing test,' demonstrating technical understanding of AI concepts.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So when you think of AI, so you mentioned Terminator. When you think of AI, like as a thing, right? How do you imagine it? Like, if you could describe it to somebody else, what would it be?",
+    "respondent_answer": "Machine learning. That's super interesting. If we could get one to pass a Turing test, that'd be neat."
+  },
+  {
+    "probe_index": 40,
+    "probe_id": "VIG_PADHOC2",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Brief positive response about AI tool helpfulness doesn't reveal understanding of AI itself.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Do you think that something like an AI tool that does that would be helpful for applying for TANF and SNAP?",
+    "respondent_answer": "Oh, for sure."
+  },
+  {
+    "probe_index": 41,
+    "probe_id": "Q-C4_PADHOC1",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "medium",
+    "reasoning": "Response discusses AI applications in marketing and creative work but doesn't reveal core understanding of what AI is.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And what do you think that would look like? Like, what is an experiment studying how people work with AI tools to access public programs?",
+    "respondent_answer": "The first thing that pops into my head is marketing. Making something unrealistic look real. Do things that painters can't do, or whatever. Something like that. Quick product prompting\u2014I was trying to test it, see how well it could do, or something like that."
+  },
+  {
+    "probe_index": 42,
+    "probe_id": "Q11_PADHOC1",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about trust in nonprofit sources doesn't reveal AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "So in the question I asked you, the person kind of telling you about this new tool was from like a local nonprofit. So if a person from a local nonprofit came to your door or emailed you or gave you a phone call, would you trust this AI tool more or less?",
+    "respondent_answer": "Less, probably. I think\u2014I just grew up, anybody comes to the door, like, get the hell out of here, stuff like that. Like, I never check my spam folder. I don't really have a good reason."
+  },
+  {
+    "probe_index": 43,
+    "probe_id": "Q11_PADHOC2",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about trusted sources for tools doesn't discuss AI concepts.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Could you think of a situation where you might hear about a tool like this that you would trust the source?",
+    "respondent_answer": "It could be anything. If I saw maybe it has a cool logo, and I noticed it on the Play Store and I tested it, that's probably the only way. If straight up New York State was like, 'Hey, man,' then like that would be more accessible than like a stranger in baggage coming to your front door or whatever."
+  },
+  {
+    "probe_index": 44,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response criticizes complexity of government application processes with no AI content.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Response",
+    "interviewer_question": "So of all the ones that you mentioned, was there one that you maybe found the application process was the most difficult?",
+    "respondent_answer": "Well, to be honest with you, the entire application process for any of that stuff is needlessly complicated. I've always found\u2014because they hand you like a whole pamphlet. It just goes on and on and on. And some of the stuff is just\u2014I feel like a lot of it can just be copied over. So I don't know why you have multiple papers that ask you the same questions. But yeah, it's always a hassle, especially since you have to do it like when you recertify every year. You have to do it multiple times, and it's like, if nothing has changed, then why do I have to do the whole packet again?"
+  },
+  {
+    "probe_index": 45,
+    "probe_id": "Q2c_PADHOC2",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Personal story about seeking benefits contains no AI-related discussion.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So you said that you got like a whole packet when you first went. So, can you kind of walk me through in the very beginning, you know, like, what made you decide, or kind of what situation were you in that made you reach out and then begin to seek an application to begin to get these benefits?",
+    "respondent_answer": "Oh, golly. Okay, so I was a YouTube content creator, and I kind of still am, and I moved to Syracuse, and I got involved with this girl who turned out to be physically abusive, and she kind of forced me to restart my life. And I held out on my funds out of pocket for a while. But luckily, I met some people who were like, 'Yeah, you got to get help. You got to go get food stamps,' and this, that and the other. And that's kind of what brought me in to DSS and to get food stamps. And eventually I went on using the Medicaid to get therapy and whatnot."
+  },
+  {
+    "probe_index": 46,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about in-person application process contains no AI content.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And so you went in to go\u2014so you took your friend's advice and you went in specifically to get SNAP and specifically to get Medicaid. So can you kind of tell me, so you went in there in person, right? You didn't go on the website or make a call. You just kind of went there in person first. Is that right?",
+    "respondent_answer": "Yeah, in person."
+  },
+  {
+    "probe_index": 47,
+    "probe_id": "Q2c_PADHOC5",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about receiving different benefits over time contains no AI discussion.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then you went and asked specifically for SNAP, and then they gave you a whole packet that had all these other programs as well. Is that right? Okay, gotcha. And so then you went and you applied for each of these, and they were all kind of complicated. So did you receive all of the benefits at the same time, or did they kind of come in one at a time? How did that work?",
+    "respondent_answer": "At first, I think all I got was EBT and Medicaid. And then later on down the line, because I had a case manager at Eilio Health I think by this point, and she was advising me to get on public assistance so I could get into a house. And that's kind of what started me on the path, and I'm on that right now."
+  },
+  {
+    "probe_index": 48,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Detailed complaint about DSS wait times and appointment confusion with no AI content.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So can you kind of tell me\u2014is there like different aspects? For example, there's time that it takes to respond, or there's just like a lot of paperwork, or there might be something where you have to collect other documents that just kind of take time to collect them. Was there something specifically, you know, maybe for a specific program, that you found to be difficult?",
+    "respondent_answer": "I think the biggest headache was just sitting there at DSS for hours on end. Like, there were times where I would go down there at 9 AM and I wouldn't leave until 3 or 4 in the afternoon. And it's like, what did I accomplish? I gave you paperwork. Like, that's it. I gave you the paperwork that you requested. Why do I have to sit here for six hours just to hand you papers? I don't understand that. And then on top of it, I would get, you know, these letters in the mail saying, 'You have an appointment on this day at this time.' And I would show up at that day at that time, and they're like, 'Oh no, you were supposed to come in yesterday.' And I'm like, 'What?' And they'd be like, 'Well, your case is closed now.' And I'm like, 'What do you mean my case is closed? You told me to come in today.' And they're like, 'No, no, it says right here you were supposed to come in yesterday.' And I'm like, 'But the letter I got in the mail says today.' And they're like, 'Well, I don't know what to tell you. Your case is closed. You're going to have to reapply.' And then I have to go through the whole process again."
+  },
+  {
+    "probe_index": 49,
+    "probe_id": "Q8_P2",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response supports using tools to streamline processes but doesn't reveal understanding of AI specifically.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Can you tell me why?",
+    "respondent_answer": "Because anything that can expedite this process and make it easier, I'm all for it. Like I said, it's needlessly complicated. And if there's a tool out there that can help streamline it and make it less of a headache, then absolutely, I would use it. I don't see why anyone wouldn't. Unless they just don't trust technology or they're worried about their information being stolen or something like that. But assuming that it's secure and it's legitimate, then yeah, absolutely, I would use it."
+  },
+  {
+    "probe_index": 50,
+    "probe_id": "Q1b_P1",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Technical Understanding - Machine Learning"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent demonstrates technical understanding by describing AI as 'machine learning,' 'algorithms that learn from data,' and discusses its prevalence in technology.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "So I used the words 'artificial intelligence' or 'AI.' Can you tell me what you understand by artificial intelligence or AI?",
+    "respondent_answer": "I mean, it's basically computer learning. It's machine learning. It's algorithms that learn from data and can make decisions based on that data. It's becoming more and more prevalent in our society. You see it everywhere\u2014in your phone, in your car, in your home. It's everywhere. And it's only going to become more prevalent as time goes on. So I think it's important that we learn how to use it and how to integrate it into our lives in a way that's beneficial to us."
+  },
+  {
+    "probe_index": 51,
+    "probe_id": "Q1b_PADHOC1",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Tool with Dual Potential"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent explicitly describes AI as a neutral tool like a hammer that can be used for good or bad depending on the user.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So when I say 'AI' or 'artificial intelligence,' does that have a positive meaning for you or a negative meaning for you?",
+    "respondent_answer": "I think it's neutral. I think it can be used for good or it can be used for bad. It's like any tool. A hammer can be used to build a house or it can be used to hurt someone. It all depends on who's using it and how they're using it. So I think AI has the potential to do a lot of good, but it also has the potential to do a lot of harm. So I think it's important that we use it responsibly and that we put safeguards in place to make sure that it's being used for good and not for bad."
+  },
+  {
+    "probe_index": 52,
+    "probe_id": "Q3b_PADHOC1",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response is about willingness to use a service regardless of nonprofit endorsement, not about AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "And then kind of the last question in the main part of the survey is\u2014in the question that I asked you, I mentioned that in the short story there was a representative from a nonprofit. So the question is, would you be willing to use the service if it was not provided and endorsed by a nonprofit in your community?",
+    "respondent_answer": "Yeah, I don't see why not."
+  },
+  {
+    "probe_index": 53,
+    "probe_id": "Q3b_P1",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response defines nonprofit organizations, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "So what do you understand by like a nonprofit in your community?",
+    "respondent_answer": "You know, it's not for money, it's not for monetary gain."
+  },
+  {
+    "probe_index": 54,
+    "probe_id": "Q3b_PADHOC2",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Technical Understanding - Machine Learning"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent mentions 'AI learning' and understanding that AI has environmental impacts, showing technical awareness.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Would there be a difference\u2014would there be a difference if like DSS was recommending using an AI tool like that, versus like a nonprofit or a trusted friend? Is there somebody or some entity or organization that you would trust most to use an AI tool like this with your personal information?",
+    "respondent_answer": "Yeah. Matter of fact, I had this little debate with my neighbor, because I took one card for myself, and I took an extra for him. And he's like, 'Oh, I'm not going to do anything with that, because there's so many scams out there these days. And you know, identity theft and blah, blah, blah.' And I told him, I said, 'Well, I got this from DSS, so, I mean, at some level, this is a government thing. I can't imagine them screwing you over and identity theft and all that stuff.' So he didn't\u2014long story short, he didn't end up signing up for the interview. And I did, because I figured I've already run into identity theft because my channel was popular enough that people would try to get into my PayPal and steal my money. So I just\u2014I don't find this to be\u2014I have no reason to believe that this would be a scam. And you know, if there's full transparency there, and whether it was profit or nonprofit, as long as the entity is saying, 'Hey, we want to experiment to see how well this can work. We're doing AI learning,' which I know that has an environmental impact, so that's always something to consider. But in the long run, it could just help the process be a little bit easier, and I would assume that that's the goal for you. So yeah, I'm all for it."
+  },
+  {
+    "probe_index": 55,
+    "probe_id": "Q2c_ADHOC",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response is about Section 8 housing application experience, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So then you actually didn't know that you were applying for Section 8 at the time. You were just kind of\u2014someone gave you some papers and then you signed them. Is that right?",
+    "respondent_answer": "Yeah. He explained the process to me. It wasn't like he was screwing me over or anything. I just\u2014I probably wasn't paying attention. Maybe he did say it was Section 8 and it just slipped my mind. But I don't recall. All I knew for sure was that I needed to sign this paperwork to get moved over to a room, and at the time I thought that it was going to be a temporary thing because they were doing the renovations. It turns out he wanted to move me to a much larger room, and that was going to be a more permanent situation for me, which he actually did me a favor because he put me in a much larger room. I was in one of the larger rooms in the whole facility."
+  },
+  {
+    "probe_index": 56,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response describes discovering Medicaid eligibility, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Can you tell me about how you found out about Medicaid then? That story?",
+    "respondent_answer": "So for most of grad school, I was qualified for the student health insurance, but towards the end of my PhD, I didn't have a 20 hour assignment, so I wasn't eligible for health coverage to the university without paying out of pocket... [detailed explanation of discovering Medicaid eligibility through SNAP]"
+  },
+  {
+    "probe_index": 57,
+    "probe_id": "VIG_P3",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Technical Understanding - Machine Learning"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent shows understanding that AI has limitations and concerns about accuracy/rigor, indicating technical awareness.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "So my first question is, how'd you go about answering that question? I know you talked a little bit about, you know, as long as your your data was secured and encrypted, was that your biggest concern? Were there anything else?",
+    "respondent_answer": "that was my biggest concern, yeah, just like protecting the confidentiality of my information. And one more thing too, is, like, AI isn't foolproof... I would just want to make sure that the tool was, like, really rigorous and was accurately reporting or disseminating the information that I had shared."
+  },
+  {
+    "probe_index": 58,
+    "probe_id": "VIG_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Mysterious/Omnipresent Cloud"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent explicitly describes AI as a 'crazy cloud' that is 'omnipresent' but hard to understand how it works.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "so when this vignette was talking about AI, that means a lot of different things to a lot of different people, can you tell me more about what it means to you? Maybe go into some of your background experience with it?",
+    "respondent_answer": "Yeah, I think I bristle at AI... I don't know this like, crazy cloud that I don't quite understand, like, how it works... it's like, omnipresent, but it's hard to actually know what it's doing and how it's operating."
+  },
+  {
+    "probe_index": 59,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Simple confirmation about Medicaid eligibility discovery, not about AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So, so you found out that you were also eligible for Medicaid based off your experience with snap.",
+    "respondent_answer": "Yes"
+  },
+  {
+    "probe_index": 60,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response compares difficulty of SNAP vs Medicaid applications, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Can you tell me between SNAP and Medicaid, which program was kind of more difficult to apply for? ",
+    "respondent_answer": "I think snap, because I think that was my first time ever navigating government services. So there was, like, a mental block, and then also just Yeah, difficulty, like compiling everything to prove that I was eligible."
+  },
+  {
+    "probe_index": 61,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response describes dental care services received through Medicaid, not AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "I don't want to put words in your mouth, but can you tell me a little bit more about maybe for, for example, some services that you use that now that you had Medicaid?",
+    "respondent_answer": "Yeah, I think the dental was the biggest. Like, I probably hadn't been to a dentist, and maybe I don't even know, 10 years. So, yeah, again, like, my first time at the dentist, I was kind of scared and finding a dentist that used Medicaid, that accepted Medicaid, like, I had to call some places. But then when I went, like, they were really kind, and I think especially because they deal with people that are on Medicaid, didn't judge that I hadn't had dental care in so long. But like, one thing, for example, like, I never got my wisdom teeth removed because that was expensive, and I never had money, and I grew up, like, pretty low income, so yeah, I could have gotten those removed, regular cleanings. I got a ton of dental work done just from not having that care for so long."
+  },
+  {
+    "probe_index": 62,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response discusses mother's experience with Medicaid application, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Did she ever talk to you or about getting access to how difficult it was to get access to Medicaid for somebody else?",
+    "respondent_answer": "Yeah, definitely. She had the same problem with the app and, like, missing a message. And then my niece got kicked off of health insurance, which was really, like, traumatic for my mom. And I was able to tell my mom my experiences of when I called the office and that they were really supportive. And so she called them and spoke to them in person, and then she was able to get her application expedited, rather than being on a waitlist again"
+  },
+  {
+    "probe_index": 63,
+    "probe_id": "VIG_PNEW",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Technical Understanding - Machine Learning"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent shows understanding of AI limitations and accuracy concerns based on personal experience with AI tools.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Did you find that easy or difficult of a question to answer? ",
+    "respondent_answer": "I would say it was like took a moment of contemplation, and then even after I thought about my first concern with confidentiality, then the second concern of accuracy, because I've used AI for, like, resumes and stuff, and then it suddenly just starts saying things that I've actually never done before. So it's just made me a little bit concerned about how valid it is."
+  },
+  {
+    "probe_index": 64,
+    "probe_id": "Q1b_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Mysterious/Omnipresent Cloud"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent describes AI as a 'crazy cloud' that is 'omnipresent' but difficult to understand how it operates.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "That's a lot about what AI does. What do you think AI is, or what do you understand AI to be? There's no great answer, and I'm not looking for a technical answer. I want to better understand, how you kind of see what it is. Not what it does.",
+    "respondent_answer": "I don't know this like, crazy cloud that I don't quite understand, like, how it works. I don't know, yeah, I just feel like it's really like, it's like, omnipresent, but it's hard to actually know what it's doing and how it's operating."
+  },
+  {
+    "probe_index": 65,
+    "probe_id": "NEW",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Simple Computer/Online Systems"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent describes AI as chatbots on phones, showing understanding of basic automated systems.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Do you think that AI would be helpful in applying for benefits? Government benefits for other people?",
+    "respondent_answer": "I don't know. I mean, sometimes when I'm on the phone, like talking to an AI chat bot, I just wish I could talk to like a human person, like it feels like it takes forever for my concerns to be legitimately addressed. And I'm just in this like spiral of saying, like human representative over and over."
+  },
+  {
+    "probe_index": 66,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "tN9tpbDh",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response confirms issues with benefit application process, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So you said there's issues with reading and writing for the people who are kind of going through the process. You also mentioned that they're understaffed. And then you said for the application there's a lot of meetings, and then they're also kind of quick to close cases. Is that right?",
+    "respondent_answer": "Yes, confirmed those issues and noted his sociology/Human Services background helps him understand both sides"
+  },
+  {
+    "probe_index": 67,
+    "probe_id": "VIG_PADHOC2",
+    "transcript_id": "tN9tpbDh",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response describes security concerns about websites/call centers, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "when I said website, kind of, what were you imagining when I asked you about that?",
+    "respondent_answer": "Imagined getting connected to someone in Indonesia who could access all personal information, security concerns"
+  },
+  {
+    "probe_index": 68,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response explains SSI recertification process, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Can you tell me a little bit about that? So you said that you have to recertify, and that they can cut you off.",
+    "respondent_answer": "Well, they send you like, I think it's every two or three years, I forget. Next year, they'll send me paperwork, and I gotta fill it out and send it back to SSI, and they'll see if you're still eligible to stay on it, which, you know, so far they haven't cut me off yet."
+  },
+  {
+    "probe_index": 69,
+    "probe_id": "Q2c_PADHOC2",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about recertification experience, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And so can you tell me a little bit about that process? Is that something where, you know, it's just kind of something that you're just used to and you kind of get it? Or is it kind of like a relief every three or so years that you get it again?",
+    "respondent_answer": "Yeah, yeah. They recertify you. It's like every few years."
+  },
+  {
+    "probe_index": 70,
+    "probe_id": "Q2c_PADHOC3",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about SSI eligibility concerns, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And are you ever worried that you're not going to receive it again?",
+    "respondent_answer": "Well, I mean, they can cut you off at any time if they think you're not eligible anymore. But I've been eligible, so I just recertify and everything's good for a couple years. They just do it every two or three years."
+  },
+  {
+    "probe_index": 71,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response clarifies benefit types received, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So you said that you're on SSI, and you recertify every three years. Are you also on cash assistance or temporary assistance as well?",
+    "respondent_answer": "No, I get EBT, SNAP, every month."
+  },
+  {
+    "probe_index": 72,
+    "probe_id": "Q-C4_PADHOC1",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Simple willingness to use AI tool without revealing understanding of what AI is.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "But my other question then, not about programs, but about benefits\u2014so if you took the same situation and then applied it to your EBT or SSI or Medicaid applications, would you be willing to apply for those benefits with the AI tool?",
+    "respondent_answer": "Yeah, I mean, if I could, sure."
+  },
+  {
+    "probe_index": 73,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response describes difficulties with benefit application waiting times, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Would you mind telling me why that was the case? So like, for example, did you have to collect documents? Or, you know, was it something where you were uncomfortable with it?",
+    "respondent_answer": "Time consuming. Had to wait. I waited almost a month and a week for my application to go through and to get approved. Because at that moment, I was homeless and I had nothing, and I had to wait."
+  },
+  {
+    "probe_index": 74,
+    "probe_id": "Q2c_PADHOC3",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response describes problems with using DSS address during homelessness, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Response",
+    "interviewer_question": "Was that something that you found made the application process more difficult?",
+    "respondent_answer": "Yeah, it was. Because I had to use DSS address for an address, and here in Syracuse, they did a program for Christmas for low income, and I almost didn't get it because DSS was my address, and they were telling me that I couldn't get it and a bunch of stuff. And I had an advocate with me at the time, and she said that that is not required for them to ask why I had a DSS address\u2014something that, you know, just blew out of proportion with them. And it got crazy."
+  },
+  {
+    "probe_index": 75,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response describes communication method with DSS and advocate, not AI understanding.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So then, were you communicating with your advocate and with the DSS\u2014were you going in there in person, or were you online or through the mail? Or how were you kind of communicating with everybody?",
+    "respondent_answer": "Telephone"
+  },
+  {
+    "probe_index": 76,
+    "probe_id": "Q2c_PADHOC7",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The conversation is about experiences with WIC and public assistance staff, with no mention or discussion of AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "When you say that they were on top of it, did you kind of see a difference in terms of the people who worked at WIC versus the people who worked at public assistance?",
+    "respondent_answer": "Living here in Syracuse, everybody treats everybody the same way. Rude and impatient. But you have to carry yourself a certain type of way, like nonchalantly, like getting where you fit in type of thing. But yeah, they're all the same. It's not bad or rude or anything else, but it's all the same."
+  },
+  {
+    "probe_index": 77,
+    "probe_id": "Q2c_PADHOC8",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The conversation is about difficulty with service providers during application process, with no mention or discussion of AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Did you have any\u2014I think we had a phrase this\u2014so when you were going through the application process, did you not maybe look forward to, but did you have any difficulty talking to the people who were kind of providing the services? I know you said you had to kind of have like a certain way that you held yourself, but was it something where they made it more difficult, or did they make it easier?",
+    "respondent_answer": "No"
+  },
+  {
+    "probe_index": 78,
+    "probe_id": "Q2c_PADHOC13",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The conversation is about unemployment eligibility requirements, with no mention or discussion of AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Gotcha. I think so. So what you're saying is that they said that you should apply for unemployment, but you didn't necessarily want to apply for unemployment. Is that right?",
+    "respondent_answer": "No, I didn't have a job. I haven't been here 18 months. In the state of New York, you have to be here 18 to 24 months to claim unemployment or be a resident for six months. And I could not apply for unemployment."
+  },
+  {
+    "probe_index": 79,
+    "probe_id": "Q1",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The conversation is about computer literacy and navigation skills, not about understanding AI specifically.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So you said that CNY Works is a place where they let you go, or they ask you to go, and there's computers available. I guess the question is, how computer savvy do you think that you are? Like, do you feel like you kind of know what you're doing? Can you navigate the computer and the Internet and everything?",
+    "respondent_answer": "Yes"
+  },
+  {
+    "probe_index": 80,
+    "probe_id": "Q2c_PADHOC20",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The conversation is about experiences with Jobs Plus and CNY Works programs, with no mention or discussion of AI.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And I guess just kind of\u2014so you mentioned the Jobs Plus and then CNY Works. So you mentioned that there's some difficulty that you had working there, but you also said that you kind of had like a positive connotation with that. So is that something where you found that to be helpful over time, or do you just kind of see it as it will be helpful for the future?",
+    "respondent_answer": "Both"
+  },
+  {
+    "probe_index": 81,
+    "probe_id": "Q8_PADHOC1",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent discusses preferring hands-on approaches as a human, but doesn't clearly demonstrate understanding of AI concepts.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Okay, why is that?",
+    "respondent_answer": "Because I'm usually a hands-on person. I like to be, you know what I mean? I'm a human, so I like hands-on. Then again, I would want it to be faster and easier."
+  },
+  {
+    "probe_index": 82,
+    "probe_id": "VIG_PADHOC2",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent gives a neutral stance on AI tools but doesn't reveal their understanding of what AI actually is.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So I used the word 'AI,' like AI tool. Can you tell me, is that\u2014does AI tool have a positive meaning for you or a negative meaning for you?",
+    "respondent_answer": "Neither. Neutral."
+  },
+  {
+    "probe_index": 83,
+    "probe_id": "VIG_P1",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "Simple Computer/Online Systems"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent defines AI as 'anything that has to do with internet,' showing a basic, oversimplified understanding of AI as general online systems.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "And then, so my last question specifically for the AI is, can you kind of tell me what your thoughts are\u2014you know, when I say AI, what does that mean to you? In general, I'll leave it at that. What does that mean to you?",
+    "respondent_answer": "Anything that has to do with internet"
+  },
+  {
+    "probe_index": 84,
+    "probe_id": "Q-C4_PADHOC2",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent gives a brief response about potential willingness to use AI tools but doesn't reveal understanding of AI concepts.",
+    "term": "AI / Artificial Intelligence",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "If DSS recommended that you use an AI tool, would that change your mind about using it at all?",
+    "respondent_answer": "Maybe"
+  },
+  {
+    "probe_index": 1,
+    "probe_id": "Q2c_PADHOC3",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Human Support Professional",
+      "In-Person vs Remote Distinction"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent clearly distinguishes between human caseworkers they could talk to in-person versus remote online caseworkers, demonstrating understanding of both themes.",
+    "term": "Caseworker",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "But did you have a similar experience\u2014so we talked about your experience in Florida. Did you have a similar experience in Nevada or in New York when you also tried to apply?",
+    "respondent_answer": "No, Nevada and New York both required in-person applications with human caseworkers you could talk to, unlike Florida which was all online with remote caseworkers."
+  },
+  {
+    "probe_index": 2,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Human Support Professional",
+      "In-Person vs Remote Distinction"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent describes named caseworkers providing personalized assistance through direct contact methods and emphasizes the in-person requirement at specific locations.",
+    "term": "Caseworker",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And in New York and Nevada, was there more human support there than in Florida?",
+    "respondent_answer": "Yes, much more human support - everything had to be done in-person at civic centers or welfare offices, with named caseworkers you could call or visit."
+  },
+  {
+    "probe_index": 3,
+    "probe_id": "VIG_PADHOC4",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "No Recognition"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent's answer of 'No one' demonstrates complete lack of recognition of what government assistance personnel represent.",
+    "term": "Caseworker",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then my other question is, so I mentioned that it would reduce your chance of interacting with bureaucrats by at least 50%. So when I say program workers or bureaucrats, who does that make you think of?",
+    "respondent_answer": "No one"
+  },
+  {
+    "probe_index": 1,
+    "probe_id": "Q2c_PADHOC10",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent discusses Social Security denial reasons but does not mention encrypted databases at all.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, great. Can you tell me a little bit about\u2014have you tried to maybe ask them about why you've been denied?",
+    "respondent_answer": "I guess the reason why I'm getting denied is because of Social Security and everything. That's like a denial to pay my rent. But I only get $600 a month, and everything does not go around whatsoever. And that's why I tell them, and they don't understand."
+  },
+  {
+    "probe_index": 2,
+    "probe_id": "Q2c_PADHOC11",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Simple confirmation about Social Security with no mention of encrypted databases.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha. Can you tell me\u2014so you said that you also received Social Security? Is that right?",
+    "respondent_answer": "Yes."
+  },
+  {
+    "probe_index": 3,
+    "probe_id": "Q2c_PADHOC13",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about medical appointments and SSI process with no reference to encrypted databases.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha. So your mom applied for Social Security when you were an infant. And so was there anything maybe that you had to do to kind of keep up with to receive your benefits?",
+    "respondent_answer": "Go to the SSI doctor, and that's about it. And I keep all my appointments, medical appointments."
+  },
+  {
+    "probe_index": 4,
+    "probe_id": "Q2c_PADHOC15",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Brief response about application denials with no mention of encrypted databases.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, great. So you receive food stamps. You also have kind of been receiving Social Security. And so you said you applied for TA, and it's been denied. Have you ever applied for any other program that has\u2014your application has been denied?",
+    "respondent_answer": "Just TA."
+  },
+  {
+    "probe_index": 5,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response focuses on required documents for applications but does not address encrypted databases.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So let me ask a follow-up question here. So did you\u2014I guess my question is, when you were trying to apply, did you understand what kind of paperwork or any kind of documents that you had to get beforehand?",
+    "respondent_answer": "Yes, she knew what documents were needed (birth certificates, social security cards, proof of income, rent, expenses, assets) but the issue was not being able to access the application itself."
+  },
+  {
+    "probe_index": 6,
+    "probe_id": "VIG_P5",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Trust Through Legitimacy",
+      "General Security/Privacy Protection"
+    ],
+    "confidence": "high",
+    "reasoning": "Response shows trust based on legitimacy (nonprofit/government) and basic understanding of encryption as protection.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "So one of the things that I mentioned in the vignette was that the website would ask you questions and save your documents in an encrypted database. Do you have any concerns about privacy or security with something like that?",
+    "respondent_answer": "Yes, would have concerns, but if it's a legitimate nonprofit and encrypted, would probably trust it since she already gives information to the government."
+  },
+  {
+    "probe_index": 7,
+    "probe_id": "Q8_P2",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "General Security/Privacy Protection"
+    ],
+    "confidence": "medium",
+    "reasoning": "Mentions concerns about information security and legitimacy, showing general understanding of data protection needs.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Can you tell me why?",
+    "respondent_answer": "Because anything that can expedite this process and make it easier, I'm all for it. Like I said, it's needlessly complicated. And if there's a tool out there that can help streamline it and make it less of a headache, then absolutely, I would use it. I don't see why anyone wouldn't. Unless they just don't trust technology or they're worried about their information being stolen or something like that. But assuming that it's secure and it's legitimate, then yeah, absolutely, I would use it."
+  },
+  {
+    "probe_index": 8,
+    "probe_id": "Q3b_PADHOC2",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Trust Through Legitimacy"
+    ],
+    "confidence": "high",
+    "reasoning": "Response emphasizes trust in government entities (DSS) over concerns about the technology itself.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Would there be a difference\u2014would there be a difference if like DSS was recommending using an AI tool like that, versus like a nonprofit or a trusted friend? Is there somebody or some entity or organization that you would trust most to use an AI tool like this with your personal information?",
+    "respondent_answer": "Yeah. Matter of fact, I had this little debate with my neighbor, because I took one card for myself, and I took an extra for him. And he's like, 'Oh, I'm not going to do anything with that, because there's so many scams out there these days. And you know, identity theft and blah, blah, blah.' And I told him, I said, 'Well, I got this from DSS, so, I mean, at some level, this is a government thing. I can't imagine them screwing you over and identity theft and all that stuff.' So he didn't\u2014long story short, he didn't end up signing up for the interview. And I did, because I figured I've already run into identity theft because my channel was popular enough that people would try to get into my PayPal and steal my money. So I just\u2014I don't find this to be\u2014I have no reason to believe that this would be a scam. And you know, if there's full transparency there, and whether it was profit or nonprofit, as long as the entity is saying, 'Hey, we want to experiment to see how well this can work. We're doing AI learning,' which I know that has an environmental impact, so that's always something to consider. But in the long run, it could just help the process be a little bit easier, and I would assume that that's the goal for you. So yeah, I'm all for it."
+  },
+  {
+    "probe_index": 9,
+    "probe_id": "VIG_P3",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "General Security/Privacy Protection",
+      "Technology Reliability Concerns"
+    ],
+    "confidence": "high",
+    "reasoning": "Shows understanding of encryption for data protection and expresses concerns about AI accuracy/reliability.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "So my first question is, how'd you go about answering that question? I know you talked a little bit about, you know, as long as your your data was secured and encrypted, was that your biggest concern? Were there anything else?",
+    "respondent_answer": "that was my biggest concern, yeah, just like protecting the confidentiality of my information. And one more thing too, is, like, AI isn't foolproof... I would just want to make sure that the tool was, like, really rigorous and was accurately reporting or disseminating the information that I had shared."
+  },
+  {
+    "probe_index": 10,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response about family's use of government services with no mention of encrypted databases.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "You know, if your family ever used any different kinds of services or government services?",
+    "respondent_answer": "Yeah, my mom definitely. We did food stamps, yeah, and like, would also just do food pantries and food banks a lot\u2026. I don't know if we ever really talked about it, but I definitely just remember growing up as a kid and being really food insecure. So I imagine that there was difficulties with my mom, like utilizing the program, and I don't know, like, for most of my childhood, my parents were married, and my dad made enough money, but didn't give my mom any money for food or for anything. For us, I was one of three kids, so I think that there were programs that we needed because my dad was not paying money into the family unit, but that because their assets were combined that we didn't technically qualify for. So I think that's probably why my mom leveraged food banks and food pantries. Perhaps the monthly amount that she got for EBT was really low."
+  },
+  {
+    "probe_index": 11,
+    "probe_id": "VIG_PADHOC2",
+    "transcript_id": "tN9tpbDh",
+    "assigned_themes": [
+      "Foreign Access Concerns"
+    ],
+    "confidence": "high",
+    "reasoning": "Specifically expresses fear about foreign access to personal information through the website.",
+    "term": "Encrypted Database",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "when I said website, kind of, what were you imagining when I asked you about that?",
+    "respondent_answer": "Imagined getting connected to someone in Indonesia who could access all personal information, security concerns"
+  },
+  {
+    "probe_index": 1,
+    "probe_id": "Q2c_PADHOC5",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent demonstrates understanding of TA (Temporary Assistance) as a specific government program they attempted to access.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha, yeah. So that's really helpful. And then would you mind kind of telling me a little bit more about your experience with TA? So I know that you said that you had food stamps first, and then you applied for TA as well. Is that right?",
+    "respondent_answer": "Yeah, I tried to apply for TA, and they keep on denying me. They denied me."
+  },
+  {
+    "probe_index": 2,
+    "probe_id": "Q2c_PADHOC9",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "medium",
+    "reasoning": "Response confirms continued receipt of food stamps, showing understanding of this specific program.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Okay, gotcha. But you still receive food stamps and that's not been denied?",
+    "respondent_answer": "Yes."
+  },
+  {
+    "probe_index": 3,
+    "probe_id": "Q2c_PADHOC13",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent demonstrates clear understanding of SSI requirements including mandatory doctor visits and medical appointments.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha. So your mom applied for Social Security when you were an infant. And so was there anything maybe that you had to do to kind of keep up with to receive your benefits?",
+    "respondent_answer": "Go to the SSI doctor, and that's about it. And I keep all my appointments, medical appointments."
+  },
+  {
+    "probe_index": 4,
+    "probe_id": "Q2c_PADHOC14",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response is too brief and doesn't reveal understanding of government programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay. Can you tell me a little bit about that? Like, so you have to\u2014is there any difficulty going to the SSI doctor, or meeting your appointments or anything that you think has been a lot at all? Or no?",
+    "respondent_answer": "No."
+  },
+  {
+    "probe_index": 5,
+    "probe_id": "Q2c_PADHOC15",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Response identifies TA as the only program application that has been denied, showing knowledge of specific programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, great. So you receive food stamps. You also have kind of been receiving Social Security. And so you said you applied for TA, and it's been denied. Have you ever applied for any other program that has\u2014your application has been denied?",
+    "respondent_answer": "Just TA."
+  },
+  {
+    "probe_index": 6,
+    "probe_id": "Q2c_PADHOC16",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response doesn't provide any information about understanding of government programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha, gotcha. Okay, so that's really helpful. Is there anything else that you would want to share about kind of your experience\u2014it can be as specific or as broad as you like\u2014about kind of accessing different benefits from the government?",
+    "respondent_answer": "No, not really."
+  },
+  {
+    "probe_index": 7,
+    "probe_id": "VIG_PADHOC2",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent demonstrates knowledge of Access.ny.gov as the specific website for applying for food stamps and benefits.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Okay, great. So could you maybe unpack that for me? So I guess when I say 'website,' what are you envisioning when I say that?",
+    "respondent_answer": "Like, website to go on to apply for benefits and all that, to apply for food stamps. Like, what website? Access.ny.gov."
+  },
+  {
+    "probe_index": 8,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "medium",
+    "reasoning": "Response confirms experience with SNAP recertification process, showing understanding of this specific program requirement.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then, so that was for the first time you applied, right? Did you ever have to do any recertification for SNAP?",
+    "respondent_answer": "Yeah"
+  },
+  {
+    "probe_index": 9,
+    "probe_id": "Q2c_PADHOC5",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "medium",
+    "reasoning": "Audio is unclear so the actual content of the response about SNAP cannot be evaluated.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Okay, so can you kind of tell me, was the process different at all for when you recertified for SNAP, then when you first applied for it?",
+    "respondent_answer": "Audio unclear - respondent described differences"
+  },
+  {
+    "probe_index": 10,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response is just a number rating without revealing understanding of government programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So, like, on a scale, like, one to 10, how would you say\u2014how difficult was it to apply for SNAP?",
+    "respondent_answer": "Three"
+  },
+  {
+    "probe_index": 11,
+    "probe_id": "Q2c_PADHOC8",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Response confirms use of only SNAP and not other specific programs like temporary assistance or Medicaid.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And so you mentioned SNAP. And I think I asked this before, but just to be clear, there's no other programs that you also use. It's only SNAP. So for example, you don't use temporary assistance or Medicaid or anything?",
+    "respondent_answer": "No"
+  },
+  {
+    "probe_index": 12,
+    "probe_id": "Q2c_PADHOC9",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "medium",
+    "reasoning": "Audio is unclear so the actual content about emotional aspects of SNAP cannot be evaluated.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then can you tell me\u2014I know we talked about like the application process, but was there anything more like emotional or psychological about, for example, like receiving SNAP, or kind of going and using SNAP at all? Anything like that. Does that make sense?",
+    "respondent_answer": "Audio unclear - respondent described emotional aspects"
+  },
+  {
+    "probe_index": 13,
+    "probe_id": "Q1_PADHOC1",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response only confirms application method without revealing understanding of government programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And so when you applied for SNAP that was all in person, right? That wasn't over a website, or that wasn't online at all. That was all in person, is that right?",
+    "respondent_answer": "Yes"
+  },
+  {
+    "probe_index": 14,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "Specific Program Names",
+      "DSS as Primary Interface",
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "high",
+    "reasoning": "Response shows knowledge of SNAP as specific program, DSS as the agency, and describes ongoing systemic problems with accessing benefits.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So can you kind of tell me a little bit about\u2014between applying for Medicaid and applying for SNAP, which one of those programs was maybe more difficult to apply for? Was Medicaid more difficult to get, or was SNAP more difficult to get?",
+    "respondent_answer": "The most difficult to get, believe it or not, is SNAP. I'm there right now. I've been dealing with DSS since December 2025. I've been for the last 90 days dealing with extreme hardship with DSS."
+  },
+  {
+    "probe_index": 15,
+    "probe_id": "Q2c_PADHOC2",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "high",
+    "reasoning": "Response describes detailed experiences of staff problems and unauthorized removal of benefits, demonstrating understanding through systemic barriers.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So, can you kind of walk me through\u2014for SNAP, kind of tell me when you first decided that you were going to apply for SNAP, and then just kind of walk me through from the beginning to now, what that application process was like?",
+    "respondent_answer": "The application by yourself is\u2014well, you have to fill out 22 pages with a lot of questions. But that part is not the hard part. The part is when it comes to the staff who process the application. [Detailed description of issues with DSS staff removing benefits without consent]"
+  },
+  {
+    "probe_index": 16,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "high",
+    "reasoning": "Response describes Medicaid as requiring constant attention due to changing coverage, showing understanding through systemic dysfunction.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha. Okay, yeah, that's really helpful. And so thank you for sharing that. So that was kind of for SNAP. I know this is kind of a separate thing, but did you also have a similar experience with Medicaid and with getting public insurance?",
+    "respondent_answer": "With public insurance, I will see it like a Wall Street game. You have to pay attention all the time. Things change, and sometimes they cover one thing, and then three months later they don't cover it no more."
+  },
+  {
+    "probe_index": 17,
+    "probe_id": "Q2c_PADHOC5",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "high",
+    "reasoning": "Response describes having to pursue coverage independently and finding out problems by surprise, demonstrating understanding through systemic barriers.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "And so do you think that they\u2014you said that you need to pay attention all the time, and that they're kind of switching what they cover. So do they tell you, or do they communicate that with you? Or is that something where you need to maybe talk to them and kind of pursue it on your own?",
+    "respondent_answer": "That is absolutely right. You have to pursue it by your own, and most likely, you find out by surprise when they don't cover that procedure. [Extended response about insurance complexity and comparison to DSS]"
+  },
+  {
+    "probe_index": 18,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "DSS as Primary Interface",
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "high",
+    "reasoning": "Response details ongoing problems with DSS staff and describes legal action timeline, showing understanding through both DSS interface and systemic dysfunction.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, can you tell me\u2014you mentioned, you just said that people at DSS are sneaky. And you're saying that they're the ones who were removing consent without signatures, and then they're also the ones who are kind of moving things around. Is that something where\u2014how long have you been experiencing that? Has that been since you've been interacting with the DSS for government programs, or has that been recently?",
+    "respondent_answer": "In front of me right now, starting in December. I mean in December, but in January, they did it without my consent and signature. [Extended detailed response about timeline of issues and legal action]"
+  },
+  {
+    "probe_index": 19,
+    "probe_id": "Q2c_PADHOC7",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "Federal vs State Distinction"
+    ],
+    "confidence": "medium",
+    "reasoning": "Response mentions Office of Administrative Hearings and Office of Temporary and Disability Assistance in Albany, showing awareness of different government levels.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Gotcha. Yeah, that is helpful. I appreciate you letting me know that. And so you said right now that you are currently in Albany right now, or you've just been communicating with Albany?",
+    "respondent_answer": "I'm in Syracuse at present. But to do that litigation, you need to fill out a form. I did it in January, and now I did it again now in February. But you have to send it to the Office of Administrative Hearings, which is an Office of Temporary and Disability Assistance, but is located in Albany, New York."
+  },
+  {
+    "probe_index": 20,
+    "probe_id": "VIG_PADHOC1",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "medium",
+    "reasoning": "Response describes negative experience with Medicaid website due to lack of internet access, showing understanding through access barriers.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Yeah, no, yes. So my question is, I used the word 'website,' so does that bring out like a positive or a negative emotion for you?",
+    "respondent_answer": "For me, I've been there before with the Medicaid. It will be negative. Sometimes, not all the time. Because it's up to the personal circumstance of the person. In my personal circumstance sometimes, I worked a year with no internet in this building, a year."
+  },
+  {
+    "probe_index": 21,
+    "probe_id": "FINAL_PADHOC1",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response doesn't provide any information about understanding of government programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Yeah, absolutely. Well, is there anything specific to trying to access any kinds of government programs specifically that you feel like we haven't covered?",
+    "respondent_answer": "At the moment, to be honest with you, I don't have nothing. But now, like speaking over the phone, maybe later, I think, 'Oh, I forgot about this,' you know."
+  },
+  {
+    "probe_index": 22,
+    "probe_id": "Q2c_PADHOC9",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "medium",
+    "reasoning": "Response mentions needing to figure out address requirements through shelter letter, indicating bureaucratic barriers to access.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And during that time, were you able to access these government programs?",
+    "respondent_answer": "Yes, once she figured out how to get an address (the shelter letter requirement)."
+  },
+  {
+    "probe_index": 23,
+    "probe_id": "VIG_PADHOC5",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Beyond Traditional Benefits"
+    ],
+    "confidence": "medium",
+    "reasoning": "Response discusses peer advocates at civic centers helping people apply for programs, extending beyond traditional program delivery.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "I want to ask you a question about kind of community and trust building. So in the short story, I mentioned that there was like a representative from a nonprofit kind of shows up at your door... does that sound feasible, or does that sound like something that could happen? But, you know, kind of two is, if there was somebody trying to work with people to help them apply for government programs, then what would that look like to you?",
+    "respondent_answer": "Questions how they'd know to come to your door, thinks it would be great for elderly on fixed incomes, suggests having peer advocates at civic centers who can see what people need and ask the right questions that AI might miss."
+  },
+  {
+    "probe_index": 24,
+    "probe_id": "Q2c_PADHOC",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Response demonstrates understanding of SNAP as a specific program accessed due to homelessness and food insecurity.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Can you just kind of walk me through your decision\u2014so like, I guess, like your first decision of, 'I want to apply for SNAP,' or 'I was told about SNAP,' and then just kind of the steps that you took to get access to SNAP?",
+    "respondent_answer": "I became homeless. So I want to say, like, I was homeless like two years ago, and me and my boyfriend, we really\u2014it was more like we needed help with getting food, because we didn't have jobs, and we didn't have a home, and all that other extra stuff. So it was really just more like we were hungry."
+  },
+  {
+    "probe_index": 25,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response only confirms application method without revealing understanding of government programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then so you went in person to the SNAP office, or did you go online?",
+    "respondent_answer": "Yeah, we went in person to the SNAP office."
+  },
+  {
+    "probe_index": 26,
+    "probe_id": "Q2c_PADHOC2",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent demonstrates clear understanding of SNAP as a specific named benefit program and its helpfulness.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So when you went to the SNAP office and then you applied there, were the SNAP benefits helpful to you?",
+    "respondent_answer": "Very much so."
+  },
+  {
+    "probe_index": 27,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent shows understanding of WIC as a specific program for pregnancy/baby assistance and describes the application process.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then you also mentioned WIC. So can you kind of tell me about your experience applying for WIC, and kind of from your first decision to apply for WIC, and then just kind of how it evolved from there?",
+    "respondent_answer": "I found out I was pregnant in like August, so I figured, you know, the more help the merrier. But that process was actually really, really easy. They didn't give me any difficulties or anything like that. So it just\u2014a little more for the baby, really."
+  },
+  {
+    "probe_index": 28,
+    "probe_id": "Q2c_PADHOC5",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response focuses on application method preference rather than understanding of government programs concept.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So you said it was really easy. Did you also go to the WIC office? Or did you do mostly things online or in person? Or how'd that work for you?",
+    "respondent_answer": "I did it in person. I feel like doing a lot of these applications and stuff is just easier in person than anything."
+  },
+  {
+    "probe_index": 29,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent demonstrates knowledge of multiple specific programs (Medicaid, SNAP, unemployment) and their application processes.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So did you also apply to Medicaid and unemployment in person as well?",
+    "respondent_answer": "Yeah, I did that with Medicaid. I applied while I did SNAP. And unemployment, I did try over the phone, but that was more difficult. And then I just went in person because I figured I could get a lot more done, and if I had any questions I could ask."
+  },
+  {
+    "probe_index": 30,
+    "probe_id": "Q2c_PADHOC7",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent compares difficulty levels across specific named programs (unemployment, WIC, SNAP).",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And then so you said that SNAP was probably the most difficult. But would you say\u2014and I don't want to put words in your mouth\u2014but you said WIC was the easiest, or were any of the other ones less easy?",
+    "respondent_answer": "Unemployment and WIC were the easiest. SNAP is easy. It's just like I said before, the questions they asked in the application just seem repetitive to me."
+  },
+  {
+    "probe_index": 31,
+    "probe_id": "Q2a_P3",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "Beyond Traditional Benefits"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent includes diaper pantry and food bank services as government programs or related assistance.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Were there any other programs that I didn't mention that you think I should mention here?",
+    "respondent_answer": "I don't\u2014like here in Syracuse, they do the diaper pantry. That's something that's like, especially for first-time moms or people who don't have the resources to get diapers like they need. That's a pretty good program, too. I had actually signed up through that, through I think it was a food bank assignment."
+  },
+  {
+    "probe_index": 32,
+    "probe_id": "Q2c_PADHOC8",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "Beyond Traditional Benefits"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent discusses food banks as supplementary assistance to food stamps, showing understanding of extended program ecosystem.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Okay, so do you also visit food banks or food pantries?",
+    "respondent_answer": "Yes, I do. I don't do it very often because I get food stamps, and now that I'm pregnant, they put me, my boyfriend and the child on the same case. So I get a little bit more food stamps. But I really just use the food banks for when times are really rough and we have like no more food toward the end of the month. Those definitely come in handy as well. They give off some good stuff."
+  },
+  {
+    "probe_index": 33,
+    "probe_id": "Q2c_PADHOC10",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response is about personal diet habits rather than understanding of government programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Would you say that after receiving SNAP, do you think your diet changed a lot in terms of what you were eating?",
+    "respondent_answer": "No, no. I've been eating the same stuff since I was a kid. My diet hasn't really changed, except for being pregnant, I eat a little bit more. But other than that, no."
+  },
+  {
+    "probe_index": 34,
+    "probe_id": "Q2a_PADHOC1",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "medium",
+    "reasoning": "Brief confirmation shows recognition of SNAP as a specific program with history of use.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So you're currently receiving SNAP, and you also received SNAP about 10 years ago, is that right?",
+    "respondent_answer": "Yep."
+  },
+  {
+    "probe_index": 35,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent describes bureaucratic problems including miscommunication, system failures, and cards not arriving as expected.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So, I'm going to break this down, maybe into like three different sections, right? So there's the first one you tried to get access on your phone. The second being when you called the office and you said that it didn't go very well. And then the third part where you went in and then got immediately your temporary card. So you said it took about a month. So like, how long were each of those phases? Do you think? Like, the phone phase, the call phase, and then the in-person phase?",
+    "respondent_answer": "The phone phase was probably for three days, messing around on my phone and not being able to figure it out. And then I called, and they're like, 'Bam, yo.' Because all I wanted was temporary\u2014all I wanted was temporary assistance to begin with, which I don't know if I've received yet. They still haven't made their decision on that, I guess yet. But the lady talked me into the SNAP benefits pretty much. And so I was\u2014she's like, 'I'm gonna send you a temporary card. You'll get that quick. You know, you're not gonna go hungry or whatever.' And I waited for a card that never\u2014still hasn't arrived in the mail. And I waited for that up until, like I said, last week, and I went\u2014or she told me I need a divorce decree. I thought that was temporary assistance, probably not as I'm thinking about it. But so that part was probably two weeks on the phone, maybe three weeks almost, and then I never received anything in the mail. So I just went in person with my divorce decree in hand, and just handed it in. Like I said, I was there maybe two hours, and it wasn't that busy."
+  },
+  {
+    "probe_index": 36,
+    "probe_id": "VIG_PADHOC2",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response is about AI tool preference rather than understanding of government programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Do you think that something like an AI tool that does that would be helpful for applying for TANF and SNAP?",
+    "respondent_answer": "Oh, for sure."
+  },
+  {
+    "probe_index": 37,
+    "probe_id": "Q11_PADHOC2",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response discusses trust in technology sources rather than understanding of government programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Could you think of a situation where you might hear about a tool like this that you would trust the source?",
+    "respondent_answer": "It could be anything. If I saw maybe it has a cool logo, and I noticed it on the Play Store and I tested it, that's probably the only way. If straight up New York State was like, 'Hey, man,' then like that would be more accessible than like a stranger in baggage coming to your front door or whatever."
+  },
+  {
+    "probe_index": 38,
+    "probe_id": "Q2c_PADHOC2",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "DSS as Primary Interface"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent describes DSS as the primary location and interface for accessing multiple benefits including food stamps and Medicaid.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So you said that you got like a whole packet when you first went. So, can you kind of walk me through in the very beginning, you know, like, what made you decide, or kind of what situation were you in that made you reach out and then begin to seek an application to begin to get these benefits?",
+    "respondent_answer": "Oh, golly. Okay, so I was a YouTube content creator, and I kind of still am, and I moved to Syracuse, and I got involved with this girl who turned out to be physically abusive, and she kind of forced me to restart my life. And I held out on my funds out of pocket for a while. But luckily, I met some people who were like, 'Yeah, you got to get help. You got to go get food stamps,' and this, that and the other. And that's kind of what brought me in to DSS and to get food stamps. And eventually I went on using the Medicaid to get therapy and whatnot."
+  },
+  {
+    "probe_index": 39,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response confirms application method but doesn't reveal understanding of government programs concept.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And so you went in to go\u2014so you took your friend's advice and you went in specifically to get SNAP and specifically to get Medicaid. So can you kind of tell me, so you went in there in person, right? You didn't go on the website or make a call. You just kind of went there in person first. Is that right?",
+    "respondent_answer": "Yeah, in person."
+  },
+  {
+    "probe_index": 40,
+    "probe_id": "Q2c_PADHOC5",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "DSS as Primary Interface",
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent shows DSS as source for multiple programs and mentions specific benefits (EBT, Medicaid, public assistance).",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then you went and asked specifically for SNAP, and then they gave you a whole packet that had all these other programs as well. Is that right? Okay, gotcha. And so then you went and you applied for each of these, and they were all kind of complicated. So did you receive all of the benefits at the same time, or did they kind of come in one at a time? How did that work?",
+    "respondent_answer": "At first, I think all I got was EBT and Medicaid. And then later on down the line, because I had a case manager at Eilio Health I think by this point, and she was advising me to get on public assistance so I could get into a house. And that's kind of what started me on the path, and I'm on that right now."
+  },
+  {
+    "probe_index": 41,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "high",
+    "reasoning": "Detailed description of bureaucratic dysfunction including long wait times, miscommunication, and system failures creating access barriers.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "So can you kind of tell me\u2014is there like different aspects? For example, there's time that it takes to respond, or there's just like a lot of paperwork, or there might be something where you have to collect other documents that just kind of take time to collect them. Was there something specifically, you know, maybe for a specific program, that you found to be difficult?",
+    "respondent_answer": "I think the biggest headache was just sitting there at DSS for hours on end. Like, there were times where I would go down there at 9 AM and I wouldn't leave until 3 or 4 in the afternoon. And it's like, what did I accomplish? I gave you paperwork. Like, that's it. I gave you the paperwork that you requested. Why do I have to sit here for six hours just to hand you papers? I don't understand that. And then on top of it, I would get, you know, these letters in the mail saying, 'You have an appointment on this day at this time.' And I would show up at that day at that time, and they're like, 'Oh no, you were supposed to come in yesterday.' And I'm like, 'What?' And they'd be like, 'Well, your case is closed now.' And I'm like, 'What do you mean my case is closed? You told me to come in today.' And they're like, 'No, no, it says right here you were supposed to come in yesterday.' And I'm like, 'But the letter I got in the mail says today.' And they're like, 'Well, I don't know what to tell you. Your case is closed. You're going to have to reapply.' And then I have to go through the whole process again."
+  },
+  {
+    "probe_index": 42,
+    "probe_id": "Q2c_PADHOC7",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent describes ongoing miscommunication problems and feeling blamed for system failures.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Okay, gotcha. So it sounds like there's kind of like miscommunication between what they're sending you and what they're telling you in person?",
+    "respondent_answer": "Yeah, and it's frustrating because it's like, I'm doing everything that you're asking me to do, and somehow I'm still messing up. And I don't understand how that's possible. Like, I'm following the instructions that you gave me, and somehow I'm still not doing it right. And it's like, well, maybe the instructions aren't clear? Maybe there's a disconnect somewhere? But they always make you feel like it's your fault, like you did something wrong. And it's like, no, I did exactly what you told me to do."
+  },
+  {
+    "probe_index": 43,
+    "probe_id": "Q3b_PADHOC2",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "DSS as Primary Interface"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent references DSS as trusted government entity for program-related services and tools.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Would there be a difference\u2014would there be a difference if like DSS was recommending using an AI tool like that, versus like a nonprofit or a trusted friend? Is there somebody or some entity or organization that you would trust most to use an AI tool like this with your personal information?",
+    "respondent_answer": "Yeah. Matter of fact, I had this little debate with my neighbor, because I took one card for myself, and I took an extra for him. And he's like, 'Oh, I'm not going to do anything with that, because there's so many scams out there these days. And you know, identity theft and blah, blah, blah.' And I told him, I said, 'Well, I got this from DSS, so, I mean, at some level, this is a government thing. I can't imagine them screwing you over and identity theft and all that stuff.' So he didn't\u2014long story short, he didn't end up signing up for the interview. And I did, because I figured I've already run into identity theft because my channel was popular enough that people would try to get into my PayPal and steal my money. So I just\u2014I don't find this to be\u2014I have no reason to believe that this would be a scam. And you know, if there's full transparency there, and whether it was profit or nonprofit, as long as the entity is saying, 'Hey, we want to experiment to see how well this can work. We're doing AI learning,' which I know that has an environmental impact, so that's always something to consider. But in the long run, it could just help the process be a little bit easier, and I would assume that that's the goal for you. So yeah, I'm all for it."
+  },
+  {
+    "probe_index": 44,
+    "probe_id": "Q2c_ADHOC",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent demonstrates knowledge of Section 8 as a specific housing assistance program, even if initially unaware of application.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And so is that when you moved into Section 8?",
+    "respondent_answer": "No, Section 8 came a little bit later. So I moved into the Y, the YMCA residential program. And then my residential case manager, he came at me with some paperwork, and he's like\u2014at the time they were doing renovations. They were renewing all the rooms because I guess the rooms weren't up to code, and he wanted me to move to a different room. And so he had me fill out this paperwork. Honestly, I didn't know what it was at the time, and it turns out it was Section 8, and he moved me into the room that I spent seven years in."
+  },
+  {
+    "probe_index": 45,
+    "probe_id": "Q2c_ADHOC",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "medium",
+    "reasoning": "Continued discussion shows understanding of Section 8 as a specific housing program despite initial confusion about application.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So then you actually didn't know that you were applying for Section 8 at the time. You were just kind of\u2014someone gave you some papers and then you signed them. Is that right?",
+    "respondent_answer": "Yeah. He explained the process to me. It wasn't like he was screwing me over or anything. I just\u2014I probably wasn't paying attention. Maybe he did say it was Section 8 and it just slipped my mind. But I don't recall. All I knew for sure was that I needed to sign this paperwork to get moved over to a room, and at the time I thought that it was going to be a temporary thing because they were doing the renovations. It turns out he wanted to move me to a much larger room, and that was going to be a more permanent situation for me, which he actually did me a favor because he put me in a much larger room. I was in one of the larger rooms in the whole facility."
+  },
+  {
+    "probe_index": 46,
+    "probe_id": "Q2a_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent explicitly states familiarity with specific program acronyms and ability to recognize eligible programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "when I asked you that question, can you just tell me a little bit more about how you understood what I was saying. So, like, for example, like, what is a government program? Did those examples make sense? Was it something that you kind of were able to answer immediately?",
+    "respondent_answer": "Yeah, because I'm familiar with the two programs I've utilized, some of the other acronyms I don't know offhand, but I could recognize the ones that I was eligible for and received."
+  },
+  {
+    "probe_index": 47,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Detailed explanation shows understanding of Medicaid as specific program and its connection to other benefits.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Can you tell me about how you found out about Medicaid then? That story?",
+    "respondent_answer": "So for most of grad school, I was qualified for the student health insurance, but towards the end of my PhD, I didn't have a 20 hour assignment, so I wasn't eligible for health coverage to the university without paying out of pocket... [detailed explanation of discovering Medicaid eligibility through SNAP]"
+  },
+  {
+    "probe_index": 48,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Confirms understanding of connection between SNAP and Medicaid as specific government programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So, so you found out that you were also eligible for Medicaid based off your experience with snap.",
+    "respondent_answer": "Yes"
+  },
+  {
+    "probe_index": 49,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent compares difficulty between two specific programs (SNAP and Medicaid) showing understanding of both.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Can you tell me between SNAP and Medicaid, which program was kind of more difficult to apply for? ",
+    "respondent_answer": "I think snap, because I think that was my first time ever navigating government services. So there was, like, a mental block, and then also just Yeah, difficulty, like compiling everything to prove that I was eligible."
+  },
+  {
+    "probe_index": 50,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Detailed response about SNAP benefits and their impact demonstrates clear understanding of this specific program.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So can you tell me one did you find the SNAP benefits helpful to you?",
+    "respondent_answer": "Oh so helpful. Yeah, it was crazy. Just like, how much I don't know I could, like, Finally, afford food for the first time in my adult life, and not feeling like I had to be so frugal and skimpy with, yeah, like, I think my budget before it was maybe like 40 bucks a week at the store, yeah. And then suddenly, I think my SNAP benefit, I don't know, it was like maybe, like 300 bucks a month. Like, it was crazy. It felt luxurious, to be honest."
+  },
+  {
+    "probe_index": 51,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent demonstrates clear knowledge of SNAP/EBT program specifics, including card usage, eligible items, and practical application experience.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So you saw there's a really big benefit to using Snap, but then you also found that it was you felt shameful for using it",
+    "respondent_answer": "Definitely. I found that when I would use the card, I would often do like self checkout, so that I wouldn't have to interact with the cashier. And there, of course, were some things that weren't covered by SNAP, like toiletries, paper products, all that kind of stuff. So it got really complicated to use the EBT. I don't know. I feel like if I was going through the cashier, then I would swipe the EBT card, which looks like a debit card, like it has come what I think is a long way from what it used to be.... Yeah. So it's kind of like more discreet in that way. But then with the cashier, if I had other products that didn't qualify for EBT, then I would have to take out my debit card. So it was, like, very, I don't know, recognizable that I was using EBT. So especially when I had transactions like that were sort of a mixed grocery load, I would always go to self checkout."
+  },
+  {
+    "probe_index": 52,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent shows detailed understanding of Medicaid program, including provider acceptance, coverage specifics, and accessing dental services.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "I don't want to put words in your mouth, but can you tell me a little bit more about maybe for, for example, some services that you use that now that you had Medicaid?",
+    "respondent_answer": "Yeah, I think the dental was the biggest. Like, I probably hadn't been to a dentist, and maybe I don't even know, 10 years. So, yeah, again, like, my first time at the dentist, I was kind of scared and finding a dentist that used Medicaid, that accepted Medicaid, like, I had to call some places. But then when I went, like, they were really kind, and I think especially because they deal with people that are on Medicaid, didn't judge that I hadn't had dental care in so long. But like, one thing, for example, like, I never got my wisdom teeth removed because that was expensive, and I never had money, and I grew up, like, pretty low income, so yeah, I could have gotten those removed, regular cleanings. I got a ton of dental work done just from not having that care for so long."
+  },
+  {
+    "probe_index": 53,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Specific Program Names",
+      "Beyond Traditional Benefits"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent discusses both food stamps/EBT and food pantries/food banks as related assistance services.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "You know, if your family ever used any different kinds of services or government services?",
+    "respondent_answer": "Yeah, my mom definitely. We did food stamps, yeah, and like, would also just do food pantries and food banks a lot\u2026. I don't know if we ever really talked about it, but I definitely just remember growing up as a kid and being really food insecure. So I imagine that there was difficulties with my mom, like utilizing the program, and I don't know, like, for most of my childhood, my parents were married, and my dad made enough money, but didn't give my mom any money for food or for anything. For us, I was one of three kids, so I think that there were programs that we needed because my dad was not paying money into the family unit, but that because their assets were combined that we didn't technically qualify for. So I think that's probably why my mom leveraged food banks and food pantries. Perhaps the monthly amount that she got for EBT was really low."
+  },
+  {
+    "probe_index": 54,
+    "probe_id": "Q2c_P1",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent describes bureaucratic problems with app messages, getting kicked off insurance, and needing expedited processing.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Did she ever talk to you or about getting access to how difficult it was to get access to Medicaid for somebody else?",
+    "respondent_answer": "Yeah, definitely. She had the same problem with the app and, like, missing a message. And then my niece got kicked off of health insurance, which was really, like, traumatic for my mom. And I was able to tell my mom my experiences of when I called the office and that they were really supportive. And so she called them and spoke to them in person, and then she was able to get her application expedited, rather than being on a waitlist again"
+  },
+  {
+    "probe_index": 55,
+    "probe_id": "NEW",
+    "transcript_id": "plPW1Zf1",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response is about AI chatbots in general, not about understanding government programs specifically.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Do you think that AI would be helpful in applying for benefits? Government benefits for other people?",
+    "respondent_answer": "I don't know. I mean, sometimes when I'm on the phone, like talking to an AI chat bot, I just wish I could talk to like a human person, like it feels like it takes forever for my concerns to be legitimately addressed. And I'm just in this like spiral of saying, like human representative over and over."
+  },
+  {
+    "probe_index": 56,
+    "probe_id": "Q2c_PADHOC3",
+    "transcript_id": "tN9tpbDh",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "medium",
+    "reasoning": "Response suggests systemic issues with missed appointments, closed cases, and people dealing with life crises affecting program access.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "So do you think that maybe if people had, you know, if it was possible for people maybe to be like, more organized, or to have something where they're able to kind of set those reminders and pieces that more people would be able to get access to these programs?",
+    "respondent_answer": "Yes, suggested a card system to track missed appointments, believes 50% of people are there for closed cases, people deal with grief/death/hospitalization"
+  },
+  {
+    "probe_index": 57,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "tN9tpbDh",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent indicates familiarity with both SNAP and TANF programs having similar experiences.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Was this your experience both with SNAP and TANF as well? Or did you have a different experience?",
+    "respondent_answer": "Same experience with both programs"
+  },
+  {
+    "probe_index": 58,
+    "probe_id": "VIG_PADHOC4",
+    "transcript_id": "tN9tpbDh",
+    "assigned_themes": [
+      "Government as Umbrella Authority"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent explicitly states 'government is behind everything' and conceptualizes government as providing help through benefits.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "do those two things kind of mean the same for you? Government programs and benefits\u2014does that mean the same thing to you?",
+    "respondent_answer": "Yes, government is behind everything, if getting benefit from somebody then government is helping"
+  },
+  {
+    "probe_index": 59,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent demonstrates specific knowledge of SSI recertification process, timeline, and eligibility requirements.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Can you tell me a little bit about that? So you said that you have to recertify, and that they can cut you off.",
+    "respondent_answer": "Well, they send you like, I think it's every two or three years, I forget. Next year, they'll send me paperwork, and I gotta fill it out and send it back to SSI, and they'll see if you're still eligible to stay on it, which, you know, so far they haven't cut me off yet."
+  },
+  {
+    "probe_index": 60,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent clearly identifies specific programs: SSI, EBT, and SNAP by name and distinguishes between them.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So you said that you're on SSI, and you recertify every three years. Are you also on cash assistance or temporary assistance as well?",
+    "respondent_answer": "No, I get EBT, SNAP, every month."
+  },
+  {
+    "probe_index": 61,
+    "probe_id": "Q2c_PADHOC7",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "Specific Program Names",
+      "DSS as Primary Interface",
+      "Federal vs State Distinction"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent mentions EBT/SNAP and SSI specifically, identifies DSS as the application location, and explicitly distinguishes federal (SSI) vs state (EBT) programs.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And so can you tell me, you know, for EBT, was that a difficult application process as well? Or was that something that was maybe a little bit easier?",
+    "respondent_answer": "That was easier. That was easier because you just go down to DSS and you fill out, you know, paperwork. It's not as hard as SSI. SSI is federal. You know, EBT is state. So it's a little easier to get."
+  },
+  {
+    "probe_index": 62,
+    "probe_id": "Q-C4_PADHOC1",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent references specific programs EBT, SSI, and Medicaid by name in context of applications.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "But my other question then, not about programs, but about benefits\u2014so if you took the same situation and then applied it to your EBT or SSI or Medicaid applications, would you be willing to apply for those benefits with the AI tool?",
+    "respondent_answer": "Yeah, I mean, if I could, sure."
+  },
+  {
+    "probe_index": 63,
+    "probe_id": "Q11_PADHOC1",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "DSS as Primary Interface"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent references 'guys over at DSS' indicating familiarity with DSS as a key interface point.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "It also kind of sounds like you're pretty socially connected. So you talk to the guys in AA, and then there's also the guys over at DSS. But if they had mentioned something about using this kind of tool, would that make you more likely to try it, or less likely?",
+    "respondent_answer": "Yeah, I would try it. Sure."
+  },
+  {
+    "probe_index": 64,
+    "probe_id": "Q2c_PADHOC3",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "DSS as Primary Interface",
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent describes using DSS address and encountering bureaucratic problems that created barriers to accessing other services.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Response",
+    "interviewer_question": "Was that something that you found made the application process more difficult?",
+    "respondent_answer": "Yeah, it was. Because I had to use DSS address for an address, and here in Syracuse, they did a program for Christmas for low income, and I almost didn't get it because DSS was my address, and they were telling me that I couldn't get it and a bunch of stuff. And I had an advocate with me at the time, and she said that that is not required for them to ask why I had a DSS address\u2014something that, you know, just blew out of proportion with them. And it got crazy."
+  },
+  {
+    "probe_index": 65,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "DSS as Primary Interface"
+    ],
+    "confidence": "medium",
+    "reasoning": "Response indicates communication with DSS as part of the program experience.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So then, were you communicating with your advocate and with the DSS\u2014were you going in there in person, or were you online or through the mail? Or how were you kind of communicating with everybody?",
+    "respondent_answer": "Telephone"
+  },
+  {
+    "probe_index": 66,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent demonstrates knowledge of both SNAP and WIC programs, including operational differences like WIC texting communications.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And so you mentioned about public assistance. Did you also have kind of difficult experiences with either SNAP or WIC?",
+    "respondent_answer": "No. WIC, they text you. And they're always\u2014here in Syracuse, Onondaga County, I don't know about any place else\u2014but yeah, they're very on top of their stuff."
+  },
+  {
+    "probe_index": 67,
+    "probe_id": "Q2c_PADHOC7",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "Systemic Barriers and Dysfunction"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent describes staff attitudes as 'rude and impatient' across programs, indicating systemic interpersonal barriers.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "When you say that they were on top of it, did you kind of see a difference in terms of the people who worked at WIC versus the people who worked at public assistance?",
+    "respondent_answer": "Living here in Syracuse, everybody treats everybody the same way. Rude and impatient. But you have to carry yourself a certain type of way, like nonchalantly, like getting where you fit in type of thing. But yeah, they're all the same. It's not bad or rude or anything else, but it's all the same."
+  },
+  {
+    "probe_index": 68,
+    "probe_id": "Q2c_PADHOC9",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent compares SNAP to WIC and describes SNAP's specific process characteristics (fast, 2 hours, easier).",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then what about SNAP? SNAP is the same?",
+    "respondent_answer": "Same way. You know, they're just like WIC. You know, it's a one-day thing, and you got\u2014you know your situation or your income or something. But SNAP is more easier. SNAP is fast going. You know, you're in and out within like two hours."
+  },
+  {
+    "probe_index": 69,
+    "probe_id": "Q2c_PADHOC10",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "Specific Program Names"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent compares SNAP experience to public assistance, showing understanding of different program experiences.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So then was the kind of like the burden or like the hassle kind of outside of the office\u2014was that also about the same as public assistance for you? Or was it different?",
+    "respondent_answer": "It's all the same"
+  },
+  {
+    "probe_index": 70,
+    "probe_id": "Q2c_PADHOC15",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "DSS as Primary Interface"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent confirms DSS office as 'they' in context of government program administration.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Oh, I see, okay. And when you say 'they,' who's 'they'? Is that the DSS office?",
+    "respondent_answer": "Yeah"
+  },
+  {
+    "probe_index": 71,
+    "probe_id": "Q2c_PADHOC17",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "DSS as Primary Interface",
+      "Beyond Traditional Benefits"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent describes DSS connecting them to Jobs Plus and mentions CNY Works as related employment services.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Is there anything more that you want to share about your experience with government programs either in Syracuse or in other places that you've received it?",
+    "respondent_answer": "DSS got me on Jobs Plus, where they help\u2014they make you go out and look for jobs. I think that that is great, that they do that. You know what I mean? So it's a plus. But the only thing that Syracuse don't have\u2014I've noticed that they have something called CNY Works, which is not quite an unemployment office, but it's like a program for like Jobs Plus where you can go down there and get on a computer and look for jobs. But they only have one location here in Syracuse. They got a lot of people here."
+  },
+  {
+    "probe_index": 72,
+    "probe_id": "Q-C4_PADHOC2",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "DSS as Primary Interface"
+    ],
+    "confidence": "medium",
+    "reasoning": "Response indicates DSS as an authority that could influence program decisions and recommendations.",
+    "term": "Government Programs",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "If DSS recommended that you use an AI tool, would that change your mind about using it at all?",
+    "respondent_answer": "Maybe"
+  },
+  {
+    "probe_index": 1,
+    "probe_id": "Q3b_PADHOC",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "Door-to-door skepticism"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent expresses clear disbelief that legitimate workers come to doors and associates door-to-door visits with fraud.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Okay, gotcha. So then my other question is, part of the story is that there's a person who comes to your door and they are letting you know about their nonprofit. Do you think that that's kind of realistic and do you think it would be a scam? Why is that?",
+    "respondent_answer": "Yeah, because TA workers don't come to people's doors and all that. I know that they come to the doors\u2014they send like fraud investigators or something like that."
+  },
+  {
+    "probe_index": 2,
+    "probe_id": "Q3b_PADHOC",
+    "transcript_id": "5W3JUqT9",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response only addresses preferred contact method without revealing understanding of nonprofits.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Okay, gotcha. So then is there like a different way? So if there was a nonprofit that was working with the community to reach out and then help you apply for benefits, would you have maybe a preferred way that they would reach out to you?",
+    "respondent_answer": "Phone call. A phone call."
+  },
+  {
+    "probe_index": 3,
+    "probe_id": "Q11_PADHOC1",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Single word response provides no insight into understanding of nonprofits.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "If you were contacted by a nonprofit\u2014by someone who came to your door and knocked on your door\u2014would you respond to that person?",
+    "respondent_answer": "Yeah"
+  },
+  {
+    "probe_index": 4,
+    "probe_id": "Q11_PADHOC1",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "Trust neutrality"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent explicitly states nonprofit endorsement would be neutral to their trust.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And so then the other thing too that I mentioned in the short story is that the person kind of telling you about the website was from a nonprofit. So my question is, if somebody approached you from a nonprofit and said that they had a website that can try to make your application easier, would that make you trust the website more, or not, or would it be neutral?",
+    "respondent_answer": "It would be neutral."
+  },
+  {
+    "probe_index": 5,
+    "probe_id": "Q11_PADHOC2",
+    "transcript_id": "BLvH1EWE",
+    "assigned_themes": [
+      "Legitimacy requires verification"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent emphasizes need to check and verify who the company really is and what they do before trusting.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Okay, and why is that?",
+    "respondent_answer": "So many things I got in my own experience that happened to me. I've been living here 22 years, so you have to think very careful. You have to be careful. It could be a nonprofit organization, and then you never know. You have to check for yourself to see if you really know who the company is, what they really do."
+  },
+  {
+    "probe_index": 6,
+    "probe_id": "VIG_P5",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Legitimacy requires verification"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent conditions trust on the nonprofit being 'legitimate,' implying verification is needed.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "So one of the things that I mentioned in the vignette was that the website would ask you questions and save your documents in an encrypted database. Do you have any concerns about privacy or security with something like that?",
+    "respondent_answer": "Yes, would have concerns, but if it's a legitimate nonprofit and encrypted, would probably trust it since she already gives information to the government."
+  },
+  {
+    "probe_index": 7,
+    "probe_id": "NC5_P2",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Legitimacy requires verification"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent details specific verification methods including online research, reviews, and calling civic centers.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So you mentioned if it's a legitimate nonprofit. How would you determine if it's legitimate or not?",
+    "respondent_answer": "Would look them up online for reviews, call the civic center to ask if they've heard of the nonprofit, do research before giving information to anyone."
+  },
+  {
+    "probe_index": 8,
+    "probe_id": "VIG_PADHOC5",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Door-to-door skepticism",
+      "Community service expectation"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent questions door-to-door approach but sees value in helping elderly and suggests community-based assistance.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "I want to ask you a question about kind of community and trust building. So in the short story, I mentioned that there was like a representative from a nonprofit kind of shows up at your door... does that sound feasible, or does that sound like something that could happen? But, you know, kind of two is, if there was somebody trying to work with people to help them apply for government programs, then what would that look like to you?",
+    "respondent_answer": "Questions how they'd know to come to your door, thinks it would be great for elderly on fixed incomes, suggests having peer advocates at civic centers who can see what people need and ask the right questions that AI might miss."
+  },
+  {
+    "probe_index": 9,
+    "probe_id": "Q11_PADHOC1",
+    "transcript_id": "kUajyL5y",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Response only addresses communication preference without revealing understanding of nonprofits.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Would it be better if the nonprofit went to your door, or if they sent you an email or maybe a text message or something?",
+    "respondent_answer": "Probably email or text."
+  },
+  {
+    "probe_index": 10,
+    "probe_id": "Q11_PADHOC1",
+    "transcript_id": "l69qvxki",
+    "assigned_themes": [
+      "Door-to-door skepticism"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent explicitly states distrust of anyone coming to the door with strong negative reaction.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "So in the question I asked you, the person kind of telling you about this new tool was from like a local nonprofit. So if a person from a local nonprofit came to your door or emailed you or gave you a phone call, would you trust this AI tool more or less?",
+    "respondent_answer": "Less, probably. I think\u2014I just grew up, anybody comes to the door, like, get the hell out of here, stuff like that. Like, I never check my spam folder. I don't really have a good reason."
+  },
+  {
+    "probe_index": 11,
+    "probe_id": "Q3b_PADHOC1",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Trust neutrality"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent indicates nonprofit endorsement makes no difference to their willingness to use service.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "And then kind of the last question in the main part of the survey is\u2014in the question that I asked you, I mentioned that in the short story there was a representative from a nonprofit. So the question is, would you be willing to use the service if it was not provided and endorsed by a nonprofit in your community?",
+    "respondent_answer": "Yeah, I don't see why not."
+  },
+  {
+    "probe_index": 12,
+    "probe_id": "Q3b_P1",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Non-monetary mission"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent directly defines nonprofit as operating without money or monetary gain as motive.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Comprehension",
+    "interviewer_question": "So what do you understand by like a nonprofit in your community?",
+    "respondent_answer": "You know, it's not for money, it's not for monetary gain."
+  },
+  {
+    "probe_index": 13,
+    "probe_id": "Q3b_PADHOC2",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Trust neutrality"
+    ],
+    "confidence": "medium",
+    "reasoning": "Respondent indicates profit vs nonprofit status doesn't matter as long as there's transparency about goals.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "Would there be a difference\u2014would there be a difference if like DSS was recommending using an AI tool like that, versus like a nonprofit or a trusted friend? Is there somebody or some entity or organization that you would trust most to use an AI tool like this with your personal information?",
+    "respondent_answer": "Yeah. Matter of fact, I had this little debate with my neighbor, because I took one card for myself, and I took an extra for him. And he's like, 'Oh, I'm not going to do anything with that, because there's so many scams out there these days. And you know, identity theft and blah, blah, blah.' And I told him, I said, 'Well, I got this from DSS, so, I mean, at some level, this is a government thing. I can't imagine them screwing you over and identity theft and all that stuff.' So he didn't\u2014long story short, he didn't end up signing up for the interview. And I did, because I figured I've already run into identity theft because my channel was popular enough that people would try to get into my PayPal and steal my money. So I just\u2014I don't find this to be\u2014I have no reason to believe that this would be a scam. And you know, if there's full transparency there, and whether it was profit or nonprofit, as long as the entity is saying, 'Hey, we want to experiment to see how well this can work. We're doing AI learning,' which I know that has an environmental impact, so that's always something to consider. But in the long run, it could just help the process be a little bit easier, and I would assume that that's the goal for you. So yeah, I'm all for it."
+  },
+  {
+    "probe_index": 14,
+    "probe_id": "VIG_PADHOC1",
+    "transcript_id": "tN9tpbDh",
+    "assigned_themes": [
+      "Legitimacy requires verification"
+    ],
+    "confidence": "high",
+    "reasoning": "Respondent expresses skepticism and demands legitimate credentials before trusting.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "can you tell me why?",
+    "respondent_answer": "Skeptical of nonprofit organization and government working together, would want them to come back next week with legitimate credentials"
+  },
+  {
+    "probe_index": 15,
+    "probe_id": "Q11",
+    "transcript_id": "x9bgu10a",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "Uncertain response provides no insight into understanding of nonprofits.",
+    "term": "Nonprofit",
+    "tourangeau_stage": "Judgment",
+    "interviewer_question": "And then so would you be willing to use this kind of service if it was not provided or endorsed by a nonprofit in your community?",
+    "respondent_answer": "I don't know"
+  },
+  {
+    "probe_index": 1,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent only provides a minimal 'yeah' confirmation without revealing any understanding of what recertification means.",
+    "term": "Recertify",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And then, so that was for the first time you applied, right? Did you ever have to do any recertification for SNAP?",
+    "respondent_answer": "Yeah"
+  },
+  {
+    "probe_index": 2,
+    "probe_id": "Q2c_PADHOC5",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "medium",
+    "reasoning": "Audio unclear makes it impossible to determine what understanding the respondent demonstrated about recertification.",
+    "term": "Recertify",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "Okay, so can you kind of tell me, was the process different at all for when you recertified for SNAP, then when you first applied for it?",
+    "respondent_answer": "Audio unclear - respondent described differences"
+  },
+  {
+    "probe_index": 3,
+    "probe_id": "Q-C4_PADHOC1",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Missed deadline consequences"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent mentions helping someone 'who missed recertification,' clearly demonstrating understanding that missing recertification has negative consequences.",
+    "term": "Recertify",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So you walk around with different applications. How do you meet the people? Is it just people that you kind of know or kind of that are in your social circle?",
+    "respondent_answer": "Meets people at the methadone clinic, knows people from when she was homeless who still hold signs at intersections, people trying to get clean, helps with applications like for Jolene who missed recertification."
+  },
+  {
+    "probe_index": 4,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "Repetitive application burden",
+      "Periodic eligibility review"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent describes recertification as needlessly complicated repetitive paperwork that happens annually, demonstrating both burden and periodic review themes.",
+    "term": "Recertify",
+    "tourangeau_stage": "Response",
+    "interviewer_question": "So of all the ones that you mentioned, was there one that you maybe found the application process was the most difficult?",
+    "respondent_answer": "Well, to be honest with you, the entire application process for any of that stuff is needlessly complicated. I've always found\u2014because they hand you like a whole pamphlet. It just goes on and on and on. And some of the stuff is just\u2014I feel like a lot of it can just be copied over. So I don't know why you have multiple papers that ask you the same questions. But yeah, it's always a hassle, especially since you have to do it like when you recertify every year. You have to do it multiple times, and it's like, if nothing has changed, then why do I have to do the whole packet again?"
+  },
+  {
+    "probe_index": 5,
+    "probe_id": "Q2c_ADHOC",
+    "transcript_id": "osM58QEC",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The response is about moving into Section 8 housing and filling out paperwork, with no mention or demonstration of understanding recertification.",
+    "term": "Recertify",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And so is that when you moved into Section 8?",
+    "respondent_answer": "No, Section 8 came a little bit later. So I moved into the Y, the YMCA residential program. And then my residential case manager, he came at me with some paperwork, and he's like\u2014at the time they were doing renovations. They were renewing all the rooms because I guess the rooms weren't up to code, and he wanted me to move to a different room. And so he had me fill out this paperwork. Honestly, I didn't know what it was at the time, and it turns out it was Section 8, and he moved me into the room that I spent seven years in."
+  },
+  {
+    "probe_index": 6,
+    "probe_id": "Q2c_PADHOC1",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "Periodic eligibility review"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent clearly describes recertification as a periodic process where eligibility is reviewed every few years by sending paperwork.",
+    "term": "Recertify",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "Can you tell me a little bit about that? So you said that you have to recertify, and that they can cut you off.",
+    "respondent_answer": "Well, they send you like, I think it's every two or three years, I forget. Next year, they'll send me paperwork, and I gotta fill it out and send it back to SSI, and they'll see if you're still eligible to stay on it, which, you know, so far they haven't cut me off yet."
+  },
+  {
+    "probe_index": 7,
+    "probe_id": "Q2c_PADHOC2",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "Routine familiarity"
+    ],
+    "confidence": "medium",
+    "reasoning": "The interviewer asks if it's something they're 'used to' and the respondent confirms it happens every few years, suggesting familiarity with the routine.",
+    "term": "Recertify",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And so can you tell me a little bit about that process? Is that something where, you know, it's just kind of something that you're just used to and you kind of get it? Or is it kind of like a relief every three or so years that you get it again?",
+    "respondent_answer": "Yeah, yeah. They recertify you. It's like every few years."
+  },
+  {
+    "probe_index": 8,
+    "probe_id": "Q2c_PADHOC3",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "Periodic eligibility review",
+      "Routine familiarity"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent demonstrates understanding of periodic eligibility review and treats it as routine, saying they 'just recertify and everything's good.'",
+    "term": "Recertify",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And are you ever worried that you're not going to receive it again?",
+    "respondent_answer": "Well, I mean, they can cut you off at any time if they think you're not eligible anymore. But I've been eligible, so I just recertify and everything's good for a couple years. They just do it every two or three years."
+  },
+  {
+    "probe_index": 9,
+    "probe_id": "Q2c_PADHOC6",
+    "transcript_id": "tVdkfpiF",
+    "assigned_themes": [
+      "none"
+    ],
+    "confidence": "high",
+    "reasoning": "The response only confirms receipt of SNAP benefits without demonstrating any understanding of what recertification means.",
+    "term": "Recertify",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "So you said that you're on SSI, and you recertify every three years. Are you also on cash assistance or temporary assistance as well?",
+    "respondent_answer": "No, I get EBT, SNAP, every month."
+  },
+  {
+    "probe_index": 1,
+    "probe_id": "Q2c_PADHOC7",
+    "transcript_id": "9fFlTnya",
+    "assigned_themes": [
+      "Stigmatized terminology reaction"
+    ],
+    "confidence": "medium",
+    "reasoning": "The respondent had a reaction to the welfare terminology, though the specific nature is unclear due to audio quality.",
+    "term": "Welfare",
+    "tourangeau_stage": "Retrieval/Recall",
+    "interviewer_question": "And what about the word 'welfare'? Like a welfare program? Does that change it at all?",
+    "respondent_answer": "Audio unclear - respondent reacted to welfare terminology"
+  },
+  {
+    "probe_index": 2,
+    "probe_id": "Q2c_PADHOC4",
+    "transcript_id": "YTQr8m03",
+    "assigned_themes": [
+      "Institutional service delivery system"
+    ],
+    "confidence": "high",
+    "reasoning": "The respondent clearly describes welfare as a formal system with physical offices, designated caseworkers, and structured in-person processes.",
+    "term": "Welfare",
+    "tourangeau_stage": "Unclassified",
+    "interviewer_question": "And in New York and Nevada, was there more human support there than in Florida?",
+    "respondent_answer": "Yes, much more human support - everything had to be done in-person at civic centers or welfare offices, with named caseworkers you could call or visit."
+  }
+]

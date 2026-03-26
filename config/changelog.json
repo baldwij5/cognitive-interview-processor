@@ -1,0 +1,185 @@
+{
+  "changelog": [
+    {
+      "version": "1.0",
+      "date": "2026-03-08",
+      "transcript_analyzed": null,
+      "run_number": null,
+      "agreement_before": null,
+      "agreement_after": null,
+      "description": "Initial schema. Interview guide questions (Q1-Q11, NC track, closing block) and all standard cognitive probes loaded from Interview Guide Amendment. Global instructions provide basic semantic matching guidance.",
+      "changes": [
+        {
+          "target": "global_instructions",
+          "action": "created",
+          "detail": "Basic instructions: identify questions and probes, use semantic matching, note older guide versions may not match."
+        },
+        {
+          "target": "all_sections",
+          "action": "created",
+          "detail": "6 sections, 41 questions, 103 probes loaded from interview guide."
+        }
+      ]
+    },
+    {
+      "version": "1.1",
+      "date": "2026-03-08",
+      "transcript_analyzed": "plPW1Zf1_processedTranscription",
+      "run_number": 1,
+      "agreement_before": 31.8,
+      "agreement_after": null,
+      "description": "Major recall improvements. Run 1 showed 7/7 accuracy but 15 missed items (31.8% agreement). Root cause: Claude was too conservative — omitting conversational follow-ups, ad-hoc probes, and questions phrased differently from the guide.",
+      "changes": [
+        {
+          "target": "global_instructions",
+          "action": "expanded",
+          "detail": "Added 12 new instruction lines. Key additions: (1) Be INCLUSIVE not conservative — include with low confidence rather than omit. (2) Interviewer statements and reflective summaries count as probes. (3) Unscripted follow-ups should use PADHOC IDs. (4) Interviewer name is Jack. (5) Long conversational exchanges may all fall under one guide question."
+        },
+        {
+          "target": "Q2c",
+          "action": "added additional_instructions",
+          "detail": "Q2c (barriers) generated 8 of 15 missed items. Added instructions explaining: this is often the longest exchange; interviewer phrases it as 'tell me about your experience with [program]'; ALL follow-ups (program comparisons, shame, family experiences, benefits received, 'tell me more' prompts) should be classified as Q2c probes with PADHOC IDs."
+        },
+        {
+          "target": "Q3b",
+          "action": "added additional_instructions",
+          "detail": "Interviewer asked about nonprofit trust using very different phrasing ('if somebody is coming to your door as a representative of a nonprofit, would that be somebody you can trust'). Added example phrasing for semantic matching."
+        },
+        {
+          "target": "Q1b",
+          "action": "added additional_instructions",
+          "detail": "Interviewer distinguished between 'what AI does' vs 'what AI IS' — a deeper comprehension probe. Added note to classify this as Q1b_P1 or ad-hoc probe."
+        },
+        {
+          "target": "VIGNETTE",
+          "action": "updated additional_instructions",
+          "detail": "Added: interviewer may ask 'did you find that easy or difficult to answer?' after vignette — classify as ad-hoc probe. Also note that follow-up concerns (AI accuracy, confidentiality) are vignette probes."
+        }
+      ]
+    },
+    {
+      "version": "1.2",
+      "date": "2026-03-08",
+      "transcript_analyzed": "YTQr8m03_refined_transcript",
+      "run_number": 2,
+      "agreement_before": 81.8,
+      "agreement_after": null,
+      "description": "Vignette boundary, probe matching, and cross-section attribution fixes. Run 2 showed 81.8% agreement (18/22) — a major improvement from 31.8%. All 4 errors were in the vignette/post-vignette area: (1) respondent's answer to post-vignette question lumped into vignette response, (2) related probe response boundary bleed, (3) encrypted database probe labeled as PADHOC instead of VIG_P5, (4) nonprofit legitimacy probe attributed to vignette instead of Q-NC5.",
+      "changes": [
+        {
+          "target": "global_instructions",
+          "action": "expanded",
+          "detail": "Added 3 new instruction blocks: PROBE MATCHING PRIORITY (prefer guide probe IDs over PADHOC IDs; check all nearby questions before assigning PADHOC), CROSS-SECTION PROBE ATTRIBUTION (attribute probes by content not conversation position; if Q11/Q-NC5 content arises during vignette, classify under Q11/Q-NC5), RESPONSE BOUNDARY RULES (each item gets only its own response; vignette reading is separate from post-vignette answers; split when respondent answers next question immediately)."
+        },
+        {
+          "target": "VIGNETTE",
+          "action": "expanded additional_instructions",
+          "detail": "Added CRITICAL BOUNDARY RULE: vignette item is the reading of the scenario only; respondent's answer to post-vignette questions belongs to Q7/Q8/Q-NC2. Added PROBE MATCHING: encrypted database questions = VIG_P5 not PADHOC; nonprofit trust/legitimacy questions = Q11 or Q-NC5 not VIGNETTE."
+        },
+        {
+          "target": "Q11",
+          "action": "added additional_instructions",
+          "detail": "Q11 may not be asked explicitly. Interviewer often covers sharing personal information / nonprofit trust through probes during the vignette discussion. Classify under Q11 and note it was not asked directly."
+        },
+        {
+          "target": "Q-NC5",
+          "action": "added additional_instructions",
+          "detail": "Same as Q11 — may not be asked explicitly. Content about nonprofit legitimacy or data sharing during vignette discussion should be classified under Q-NC5. NC5_P2 specifically covers nonprofit legitimacy questions."
+        }
+      ]
+    },
+    {
+      "version": "1.3",
+      "date": "2026-03-08",
+      "transcript_analyzed": "osM58QEC_refined_transcript",
+      "run_number": 3,
+      "agreement_before": 86.4,
+      "agreement_after": null,
+      "description": "Short confirmatory probe recognition. Run 3 showed 86.4% agreement (19/22) — 0 incorrect, 3 missed. All 3 misses were short confirmatory/clarifying questions during the Q2c barriers exchange that Claude skipped because of their brevity (e.g. 'so at the time you were homeless, is that right?').",
+      "changes": [
+        {
+          "target": "global_instructions",
+          "action": "expanded",
+          "detail": "Added new bullet under CRITICAL INSTRUCTIONS FOR COMPLETENESS: short confirmatory and clarifying questions count as probes when they confirm important factual details or prompt a response. Examples given: 'is that right?', 'so at the time you were homeless?', 'is that when you moved into Section 8?'. Explicitly states: do NOT skip them just because they are short."
+        },
+        {
+          "target": "Q2c",
+          "action": "expanded additional_instructions",
+          "detail": "Added specific mention of short confirmatory/clarifying questions within the Q2c exchange: 'so at the time you were homeless, is that right?', 'is that when you moved into Section 8?', 'so you didn't know you were applying for that?' — these verify key facts of the respondent's story and should be classified as Q2c ad-hoc probes."
+        }
+      ]
+    },
+    {
+      "version": "1.4",
+      "date": "2026-03-08",
+      "transcript_analyzed": "x9bgu10a_refined_transcript",
+      "run_number": 4,
+      "agreement_before": 78.9,
+      "agreement_after": null,
+      "description": "Topic shift detection, Q2a/Q2b distinction, and tangential probe coverage. Run 4 showed 78.9% agreement (30/38) on a complex transcript with 38 items. 5 incorrect (Q2b misclassified as Q2a probe, Q1 tech probes stuck under Q2c, Q11 trust probe stuck under Q-C4) and 3 missed (tangential job-related probes during Q2c).",
+      "changes": [
+        {
+          "target": "global_instructions",
+          "action": "expanded",
+          "detail": "Added TOPIC SHIFT DETECTION block: when the interviewer changes subject mid-exchange, assign the probe to the NEW topic's parent question. Examples: tech/computer questions during Q2c = Q1; trust/provider questions during Q-C4 = Q11."
+        },
+        {
+          "target": "Q2a",
+          "action": "added additional_instructions",
+          "detail": "Q2a is a YES/NO screening question. When the interviewer asks 'which programs?' that is Q2b, not a Q2a ad-hoc probe."
+        },
+        {
+          "target": "Q2b",
+          "action": "added additional_instructions",
+          "detail": "Added common conversational phrasings: 'which ones have you had experience with?', 'which programs have you used or are using?'. These are Q2b, not Q2a probes."
+        },
+        {
+          "target": "Q1",
+          "action": "added additional_instructions",
+          "detail": "Q1 content may appear OUT OF ORDER. Tech confidence and device usage questions during Q2c exchange should be classified under Q1."
+        },
+        {
+          "target": "Q2c",
+          "action": "expanded additional_instructions",
+          "detail": "Added tangential probe coverage: employment/job-related follow-ups during barriers discussion are Q2c probes. Added topic shift caveat: if interviewer pivots to tech/computer skills, that is Q1 not Q2c."
+        },
+        {
+          "target": "Q11",
+          "action": "expanded additional_instructions",
+          "detail": "Expanded to cover closing block topic shifts: 'would you be willing to use this service if it wasn't from a nonprofit?' is Q11 content about trust/provider concern, wherever it appears."
+        }
+      ]
+    },
+    {
+      "version": "1.5",
+      "date": "2026-03-08",
+      "transcript_analyzed": "kUajyL5y_refined_transcript, l69qvxki_refined_transcript",
+      "run_number": "5-6",
+      "agreement_before": "92.3% / 85.7%",
+      "agreement_after": null,
+      "description": "Q2b/Q2c boundary, Q2c question-vs-probe, AI perception topic shift, and Q-C3 vs VIG_P6 distinction. Run 5 hit 92.3% (target zone). Run 6 at 85.7% with errors concentrated in AI perception and time-savings classification.",
+      "changes": [
+        {
+          "target": "Q2b",
+          "action": "expanded additional_instructions",
+          "detail": "Clarified Q2b vs Q2c boundary: 'which was most difficult?' is Q2c (barriers), not Q2b (program listing). Q2b is only about LISTING which programs were used."
+        },
+        {
+          "target": "Q2c",
+          "action": "expanded additional_instructions",
+          "detail": "Added: Q2c should appear as ONE question item. All follow-ups during the barriers exchange are PROBES (Q2c_PADHOC), not additional Q2c question items. Do not create multiple Q2c entries."
+        },
+        {
+          "target": "Q1b",
+          "action": "expanded additional_instructions",
+          "detail": "Q1b content (AI perception, positive/negative feelings about AI, AI associations like Terminator/robots) often appears DURING or AFTER the vignette. Classify under Q1b even if it appears in the vignette section. Not a vignette probe."
+        },
+        {
+          "target": "Q-C3",
+          "action": "added additional_instructions",
+          "detail": "Distinguish from VIG_P6: Q-C3 asks for respondent's ESTIMATE of time savings; VIG_P6 asks about REACTION to hearing the dose percentage. Classify by content not position."
+        }
+      ]
+    }
+  ]
+}
